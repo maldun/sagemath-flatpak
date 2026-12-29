@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.sagemath.SageMath</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>SageMath</name>
+  <summary>Open-source mathematics software system</summary>
+  <description>
+    <p>
+      SageMath builds on many existing open-source packages (NumPy, SciPy,
+      matplotlib, SymPy, Maxima, GAP, FLINT, PARI, Singular, R, ...) and gives
+      access to them through a common, Python-based language. It covers algebra,
+      calculus, number theory, combinatorics, graph theory, cryptography,
+      numerical analysis and much more.
+    </p>
+    <p>This package contains the Sage console and the JupyterLab notebook with the Sage kernel.</p>
+  </description>
+  <launchable type="desktop-id">org.sagemath.SageMath.desktop</launchable>
+  <url type="homepage">https://www.sagemath.org/</url>
+  <url type="bugtracker">https://github.com/sagemath/sage/issues</url>
+  <categories>
+    <category>Education</category>
+    <category>Science</category>
+    <category>Math</category>
+  </categories>
+  <releases>
+    <release version="10.9" date="2026-05-05"/>
+  </releases>
+  <content_rating type="oars-1.1"/>
+</component>

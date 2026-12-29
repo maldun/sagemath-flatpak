@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=SageMath Notebook
+GenericName=Computer Algebra System
+Comment=SageMath in JupyterLab (close the terminal to stop the server)
+Exec=sagemath-notebook
+Icon=org.sagemath.SageMath.Notebook
+Terminal=true
+Categories=Education;Math;Science;
+Keywords=math;algebra;jupyter;notebook;cas;

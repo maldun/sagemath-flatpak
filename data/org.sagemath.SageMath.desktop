@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=SageMath
+GenericName=Computer Algebra System
+Comment=Open-source mathematics software system (console)
+Exec=sage
+Icon=org.sagemath.SageMath
+Terminal=true
+Categories=Education;Math;Science;
+Keywords=math;algebra;calculus;number theory;python;cas;

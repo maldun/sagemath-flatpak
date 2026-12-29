@@ -1,0 +1,118 @@
+# Flatpak manifest for SageMath
+#
+# Build & install (user):
+#   flatpak-builder --user --install --force-clean build-dir org.sagemath.SageMath.yml
+# Run:
+#   flatpak run org.sagemath.SageMath            # Sage console
+#   flatpak run --command=sagemath-notebook org.sagemath.SageMath   # JupyterLab
+#
+# Sage is built in-tree from the official release tarball, which already
+# contains every upstream package, so the build runs without network access.
+# The Freedesktop *Sdk* is used as runtime (not the Platform) because Sage
+# needs gcc/g++/gfortran at run time (Cython, %cython, sage -pip, ...).
+
+id: org.sagemath.SageMath
+runtime: org.freedesktop.Sdk
+runtime-version: '25.08'
+sdk: org.freedesktop.Sdk
+command: sage
+
+finish-args:
+  - --share=network          # Jupyter server on localhost, sage -pip, internet DB lookups
+  - --share=ipc
+  - --socket=wayland
+  - --socket=fallback-x11
+  - --device=dri
+  - --filesystem=home        # work with your own .sage/.py/.ipynb files
+  - --env=SAGE_NUM_THREADS=4
+
+modules:
+  # --- Sage build prerequisites missing from the Freedesktop SDK -------------
+  - name: boost-headers        # Sage only needs the header-only part of Boost
+    buildsystem: simple
+    build-commands:
+      - mkdir -p /app/include
+      - cp -r boost /app/include/
+    sources:
+      - type: archive
+        url: https://archives.boost.io/release/1.87.0/source/boost_1_87_0.tar.bz2
+        mirror-urls:
+          - https://downloads.sourceforge.net/project/boost/boost/1.87.0/boost_1_87_0.tar.bz2
+        sha256: af57be25cb4c4f4b413ed692fe378affb4352ea50fbe294a11ef548f4d527d89
+
+  - name: bc
+    config-opts:
+      - --with-readline
+    make-args:
+      - MAKEINFO=true
+    make-install-args:
+      - MAKEINFO=true
+    sources:
+      - type: archive
+        url: https://ftp.gnu.org/gnu/bc/bc-1.08.2.tar.gz
+        mirror-urls:
+          - https://ftpmirror.gnu.org/gnu/bc/bc-1.08.2.tar.gz
+        sha256: ae470fec429775653e042015edc928d07c8c3b2fc59765172a330d3d87785f86
+
+  # --- SageMath ---------------------------------------------------------------
+  - name: sagemath
+    buildsystem: simple
+    build-options:
+      no-debuginfo: true
+      strip: false           # stripping thousands of Sage .so files is slow and buys little
+      env:
+        SAGE_FAT_BINARY: 'yes'       # run on any x86-64 CPU, not just the build host
+        SAGE_KEEP_BUILT_SPKGS: 'no'
+        V: '0'
+    build-commands:
+      # Sage is used in place (SAGE_ROOT=/app/sage), like a source install, but
+      # with a regular (non-editable) sagelib wheel: OSTree zeroes all mtimes, which
+      # would make the editable meson-python loader try to recompile on import.
+      - mkdir -p /app/sage
+      - cp -a . /app/sage/
+      - >
+        cd /app/sage &&
+        ./configure
+        --disable-doc
+        --disable-editable
+        --enable-fat-binary
+        --disable-download-from-upstream-url
+        --with-boost=/app
+      - >
+        cd /app/sage &&
+        export MAKEFLAGS="-j${FLATPAK_BUILDER_N_JOBS}" SAGE_NUM_THREADS="${FLATPAK_BUILDER_N_JOBS}" &&
+        make build
+      # Trim: tarballs, logs and build leftovers are not needed at run time.
+      - cd /app/sage && rm -rf upstream logs local/var/tmp config.log config.status
+      - find /app/sage -name '*.o' -delete
+    sources:
+      - type: archive
+        url: https://github.com/sagemath/sage/releases/download/10.9/sage-10.9.tar.gz
+        sha256: a9ad3cfef8397b90c1747009e4c94e1c0fd2c8fcb8d5f92fa034c71cc0051620
+      # The release tarball only ships a macOS wheel of rpds_py (Rust package);
+      # add the matching Linux wheel for the SDK's Python 3.13 (checksum from
+      # build/pkgs/rpds_py/checksums.ini).
+      - type: file
+        url: https://files.pythonhosted.org/packages/b7/de/f7192e12b21b9e9a68a6d0f249b4af3fdcdff8418be0767a627564afa1f1/rpds_py-0.30.0-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
+        sha256: 9027da1ce107104c50c81383cae773ef5c24d296dd11c99e2629dbd7967a20c6
+        dest: upstream
+
+  # --- Launchers, desktop integration, smoke test -----------------------------
+  # Separate module so a change here does not trigger a full Sage rebuild.
+  - name: sagemath-desktop
+    buildsystem: simple
+    build-commands:
+      - >
+        /app/sage/sage -c 'F = factor(2^64+1); assert list(F) == [(274177, 1), (67280421310721, 1)], F;
+        assert integrate(sin(x)^2, x, 0, pi) == pi/2; print("Sage OK:", version())'
+      - install -Dm755 sage-wrapper.sh /app/bin/sage
+      - ln -sf sage /app/bin/sagemath
+      - install -Dm755 sagemath-notebook.sh /app/bin/sagemath-notebook
+      - install -Dm644 org.sagemath.SageMath.desktop /app/share/applications/org.sagemath.SageMath.desktop
+      - install -Dm644 org.sagemath.SageMath.Notebook.desktop /app/share/applications/org.sagemath.SageMath.Notebook.desktop
+      - install -Dm644 org.sagemath.SageMath.metainfo.xml /app/share/metainfo/org.sagemath.SageMath.metainfo.xml
+      - install -Dm644 /app/sage/src/sage/ext_data/notebook-ipython/logo.svg /app/share/icons/hicolor/scalable/apps/org.sagemath.SageMath.svg
+      - install -Dm644 /app/sage/src/sage/ext_data/notebook-ipython/logo.svg /app/share/icons/hicolor/scalable/apps/org.sagemath.SageMath.Notebook.svg
+    sources:
+      - type: dir
+        path: data

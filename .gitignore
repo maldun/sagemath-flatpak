@@ -1,0 +1,6 @@
+# flatpak-builder state and outputs
+.flatpak-builder/
+build-dir/
+repo/
+*.flatpak
+build.log
