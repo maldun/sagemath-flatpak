@@ -3,8 +3,10 @@
 **Unofficial** flatpak packaging of [SageMath](https://www.sagemath.org/); not
 affiliated with or endorsed by the Sage project. SageMath itself is GPL-3.0-or-later.
 
-Builds SageMath 10.9 from the official release tarball (it already contains all
-upstream packages, so the build needs no network once the tarball is fetched).
+Builds SageMath 10.9 from its git release tag. Every third-party source file
+Sage builds (~265 packages: PARI, FLINT, GAP, Maxima, ...) is listed with its
+sha256 in `sage-upstream-sources.json`, so flatpak-builder downloads and verifies
+everything up front and the build itself runs without network access.
 
 ## Build & install
 
@@ -54,16 +56,27 @@ Optional shell alias: `alias sage='flatpak run org.sagemath.SageMath'`.
 - `DOT_SAGE` and Jupyter config live under `~/.var/app/org.sagemath.SageMath/`,
   so they do not clash with a natively installed Sage.
 - Extra modules: Boost headers and GNU bc (Sage prerequisites missing from the
-  SDK), plus the Linux `rpds_py` wheel, which the release tarball lacks.
+  SDK).
 - The sandbox has a private `/tmp`; keep files you pass to Sage under `$HOME`.
 - Permissions: home directory, network (Jupyter on localhost), display.
-- To update to a new Sage release: change `url`/`sha256` in the manifest (the sha256 is listed on the
-  GitHub release page as an asset digest) and `<release>` in the metainfo.
-  Then check whether the new tarball lacks Linux wheels again (see the
-  `rpds_py` source in the manifest).
+
+## Updating to a new Sage release
+
+    git clone --depth 1 --branch 10.10 https://github.com/sagemath/sage.git /tmp/sage-src
+    tools/generate-sources.py /tmp/sage-src -o sage-upstream-sources.json
+    git -C /tmp/sage-src rev-parse HEAD     # -> commit: in the manifest
+
+Then set `tag:` and `commit:` of the git source in the manifest, add a
+`<release>` entry to `data/org.sagemath.SageMath.metainfo.xml`, and rebuild.
+If the new release needs a different Python, adjust `--python` (the SDK 25.08
+has 3.13). The generator picks, per package, the plain source tarball or the
+wheel matching the runtime's Python/arch, and includes optional packages that
+standard ones depend on; it warns if a package has no usable file.
 
 ## Files
 
 - `org.sagemath.SageMath.yml`: flatpak-builder manifest
+- `sage-upstream-sources.json`: pinned third-party sources (generated)
+- `tools/generate-sources.py`: generator for that file
 - `build.sh`: build/install/bundle helper
 - `data/`: launcher scripts, desktop entries, AppStream metainfo

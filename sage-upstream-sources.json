@@ -1,0 +1,3434 @@
+[
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/a/accessible_pygments/accessible_pygments-0.0.5-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/accessible_pygments/accessible_pygments-0.0.5-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/accessible_pygments/accessible_pygments-0.0.5-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/accessible_pygments/accessible_pygments-0.0.5-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/accessible_pygments-0.0.5-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "accessible_pygments-0.0.5-py3-none-any.whl",
+    "sha256": "88ae3211e68a1d0b011504b2ffc1691feafce124b845bd072ab6f9f66f34d4b7"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/a/alabaster/alabaster-1.0.0-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/alabaster/alabaster-1.0.0-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/alabaster/alabaster-1.0.0-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/alabaster/alabaster-1.0.0-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/alabaster-1.0.0-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "alabaster-1.0.0-py3-none-any.whl",
+    "sha256": "fc6786402dc3fcb2de3cabd5fe455a2db534b371124f1f21de8731783dec828b"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/a/anyio/anyio-4.13.0-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/anyio/anyio-4.13.0-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/anyio/anyio-4.13.0-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/anyio/anyio-4.13.0-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/anyio-4.13.0-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "anyio-4.13.0-py3-none-any.whl",
+    "sha256": "08b310f9e24a9594186fd75b4f73f4a4152069e3853f1ed8bfbf58369f4ad708"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py2.py3/a/appdirs/appdirs-1.4.4-py2.py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/appdirs/appdirs-1.4.4-py2.py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/appdirs/appdirs-1.4.4-py2.py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/appdirs/appdirs-1.4.4-py2.py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/appdirs-1.4.4-py2.py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "appdirs-1.4.4-py2.py3-none-any.whl",
+    "sha256": "a841dacd6b99318a741b166adb07e19ee71a274450e68237b4650ca1055ab128"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/source/a/appnope/appnope-0.1.4.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/appnope/appnope-0.1.4.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/appnope/appnope-0.1.4.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/appnope/appnope-0.1.4.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/appnope-0.1.4.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "appnope-0.1.4.tar.gz",
+    "sha256": "1de3860566df9caf38f01f86f65e0e13e379af54f9e4bee1e66b48f2efffd1ee"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/source/a/argon2_cffi/argon2_cffi-25.1.0.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/argon2_cffi/argon2-cffi-25.1.0.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/argon2_cffi/argon2-cffi-25.1.0.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/argon2_cffi/argon2-cffi-25.1.0.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/argon2-cffi-25.1.0.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "argon2-cffi-25.1.0.tar.gz",
+    "sha256": "694ae5cc8a42f4c4e2bf2ca0e64e51e23a040c6a517a85074683d3959e1346c1"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/source/a/argon2_cffi_bindings/argon2_cffi_bindings-25.1.0.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/argon2_cffi_bindings/argon2-cffi-bindings-25.1.0.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/argon2_cffi_bindings/argon2-cffi-bindings-25.1.0.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/argon2_cffi_bindings/argon2-cffi-bindings-25.1.0.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/argon2-cffi-bindings-25.1.0.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "argon2-cffi-bindings-25.1.0.tar.gz",
+    "sha256": "b957f3e6ea4d55d820e40ff76f450952807013d361a65d7f28acc0acbf29229d"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/a/arrow/arrow-1.4.0-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/arrow/arrow-1.4.0-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/arrow/arrow-1.4.0-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/arrow/arrow-1.4.0-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/arrow-1.4.0-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "arrow-1.4.0-py3-none-any.whl",
+    "sha256": "749f0769958ebdc79c173ff0b0670d59051a535fa26e8eba02953dc19eb43205"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/a/asttokens/asttokens-3.0.1-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/asttokens/asttokens-3.0.1-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/asttokens/asttokens-3.0.1-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/asttokens/asttokens-3.0.1-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/asttokens-3.0.1-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "asttokens-3.0.1-py3-none-any.whl",
+    "sha256": "15a3ebc0f43c2d0a50eeafea25e19046c68398e487b9f1f5b517f7c0f40f976a"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/a/async_lru/async_lru-2.3.0-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/async_lru/async_lru-2.3.0-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/async_lru/async_lru-2.3.0-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/async_lru/async_lru-2.3.0-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/async_lru-2.3.0-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "async_lru-2.3.0-py3-none-any.whl",
+    "sha256": "eea27b01841909316f2cc739807acea1c623df2be8c5cfad7583286397bb8315"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/a/attrs/attrs-26.1.0-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/attrs/attrs-26.1.0-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/attrs/attrs-26.1.0-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/attrs/attrs-26.1.0-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/attrs-26.1.0-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "attrs-26.1.0-py3-none-any.whl",
+    "sha256": "c647aa4a12dfbad9333ca4e71fe62ddc36f4e63b2d260a37a8b83d2f043ac309"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/b/babel/babel-2.18.0-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/babel/babel-2.18.0-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/babel/babel-2.18.0-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/babel/babel-2.18.0-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/babel-2.18.0-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "babel-2.18.0-py3-none-any.whl",
+    "sha256": "e2b422b277c2b9a9630c1d7903c2a00d0830c409c59ac8cae9081c92f1aeba35"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/source/b/beautifulsoup4/beautifulsoup4-4.14.3.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/beautifulsoup4/beautifulsoup4-4.14.3.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/beautifulsoup4/beautifulsoup4-4.14.3.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/beautifulsoup4/beautifulsoup4-4.14.3.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/beautifulsoup4-4.14.3.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "beautifulsoup4-4.14.3.tar.gz",
+    "sha256": "6292b1c5186d356bba669ef9f7f051757099565ad9ada5dd630bd9de5fa7fb86"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/source/b/beniget/beniget-0.5.0.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/beniget/beniget-0.5.0.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/beniget/beniget-0.5.0.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/beniget/beniget-0.5.0.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/beniget-0.5.0.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "beniget-0.5.0.tar.gz",
+    "sha256": "e7af11fa8ec7de3d3eb3d98b1e722d15d44017d8b35d8aa11d54f6719b312f22"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/b/bleach/bleach-6.3.0-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/bleach/bleach-6.3.0-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/bleach/bleach-6.3.0-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/bleach/bleach-6.3.0-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/bleach-6.3.0-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "bleach-6.3.0-py3-none-any.whl",
+    "sha256": "fe10ec77c93ddf3d13a73b035abaac7a9f5e436513864ccdad516693213c65d6"
+  },
+  {
+    "type": "file",
+    "url": "https://github.com/BRiAl/BRiAl/releases/download/1.2.15/brial-1.2.15.tar.bz2",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/brial/brial-1.2.15.tar.bz2",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/brial/brial-1.2.15.tar.bz2",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/brial/brial-1.2.15.tar.bz2",
+      "https://github.com/sagemath/sage/releases/download/10.9/brial-1.2.15.tar.bz2"
+    ],
+    "dest": "upstream",
+    "dest-filename": "brial-1.2.15.tar.bz2",
+    "sha256": "1d0e7de01b1b60ad892dee6c02503f5932e2ed211f3f8dbdf1a3216c696ef201"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/c/cachetools/cachetools-7.0.5-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/cachetools/cachetools-7.0.5-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/cachetools/cachetools-7.0.5-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/cachetools/cachetools-7.0.5-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/cachetools-7.0.5-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "cachetools-7.0.5-py3-none-any.whl",
+    "sha256": "46bc8ebefbe485407621d0a4264b23c080cedd913921bad7ac3ed2f26c183114"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/c/calver/calver-2025.10.20-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/calver/calver-2025.10.20-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/calver/calver-2025.10.20-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/calver/calver-2025.10.20-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/calver-2025.10.20-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "calver-2025.10.20-py3-none-any.whl",
+    "sha256": "d7d75224eed9d9263f4fb30008487615196d208d14752bfd93fea7af2c84f508"
+  },
+  {
+    "type": "file",
+    "url": "https://github.com/cddlib/cddlib/releases/download/0.94n/cddlib-0.94n.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/cddlib/cddlib-0.94n.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/cddlib/cddlib-0.94n.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/cddlib/cddlib-0.94n.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/cddlib-0.94n.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "cddlib-0.94n.tar.gz",
+    "sha256": "b87ee07ba2c1d0ab92a3e4eccacdf568f981a095a392e3b9efd7e7e4a9e125b1"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/c/certifi/certifi-2026.2.25-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/certifi/certifi-2026.2.25-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/certifi/certifi-2026.2.25-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/certifi/certifi-2026.2.25-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/certifi-2026.2.25-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "certifi-2026.2.25-py3-none-any.whl",
+    "sha256": "027692e4402ad994f1c42e52a4997a9763c646b73e4096e4d5d6db8af1d6f0fa"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/source/c/cffi/cffi-2.0.0.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/cffi/cffi-2.0.0.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/cffi/cffi-2.0.0.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/cffi/cffi-2.0.0.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/cffi-2.0.0.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "cffi-2.0.0.tar.gz",
+    "sha256": "44d1b5909021139fe36001ae048dbdde8214afa20200eda0f64c068cac5d5529"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/c/chardet/chardet-7.4.0.post2-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/chardet/chardet-7.4.0.post2-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/chardet/chardet-7.4.0.post2-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/chardet/chardet-7.4.0.post2-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/chardet-7.4.0.post2-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "chardet-7.4.0.post2-py3-none-any.whl",
+    "sha256": "e0c9c6b5c296c0e5197bc8876fcc04d58a6ddfba18399e598ba353aba28b038e"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/c/charset_normalizer/charset_normalizer-3.4.6-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/charset_normalizer/charset_normalizer-3.4.6-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/charset_normalizer/charset_normalizer-3.4.6-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/charset_normalizer/charset_normalizer-3.4.6-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/charset_normalizer-3.4.6-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "charset_normalizer-3.4.6-py3-none-any.whl",
+    "sha256": "947cf925bc916d90adba35a64c82aace04fa39b46b52d4630ece166655905a69"
+  },
+  {
+    "type": "file",
+    "url": "https://github.com/dimpase/autocliquer/releases/download/v1.23/cliquer-1.23.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/cliquer/cliquer-1.23.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/cliquer/cliquer-1.23.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/cliquer/cliquer-1.23.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/cliquer-1.23.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "cliquer-1.23.tar.gz",
+    "sha256": "c1d7cc927b7efe76ff4f11e1f01bee473e37360fb54843b16b287e3ad161287b"
+  },
+  {
+    "type": "file",
+    "url": "https://github.com/Kitware/CMake/releases/download/v3.31.9/cmake-3.31.9.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/cmake/cmake-3.31.9.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/cmake/cmake-3.31.9.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/cmake/cmake-3.31.9.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/cmake-3.31.9.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "cmake-3.31.9.tar.gz",
+    "sha256": "5d4fdec04247ca8a8e8f63692f0d0f1e9d6d082a2bdd008dff8ab3ba7215aa83"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py2.py3/c/colorama/colorama-0.4.6-py2.py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/colorama/colorama-0.4.6-py2.py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/colorama/colorama-0.4.6-py2.py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/colorama/colorama-0.4.6-py2.py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/colorama-0.4.6-py2.py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "colorama-0.4.6-py2.py3-none-any.whl",
+    "sha256": "4f1d9991f5acc0ca119f9d443620b77f9d6b33703e51011c16baf57afb285fc6"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/c/comm/comm-0.2.3-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/comm/comm-0.2.3-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/comm/comm-0.2.3-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/comm/comm-0.2.3-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/comm-0.2.3-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "comm-0.2.3-py3-none-any.whl",
+    "sha256": "c615d91d75f7f04f095b30d1c1711babd43bdc6419c1be9886a85f2f4e489417"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/source/c/contourpy/contourpy-1.3.3.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/contourpy/contourpy-1.3.3.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/contourpy/contourpy-1.3.3.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/contourpy/contourpy-1.3.3.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/contourpy-1.3.3.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "contourpy-1.3.3.tar.gz",
+    "sha256": "083e12155b210502d0bca491432bb04d56dc3432f95a979b429f2848c3dbe880"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/c/conway_polynomials/conway_polynomials-0.10-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/conway_polynomials/conway_polynomials-0.10-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/conway_polynomials/conway_polynomials-0.10-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/conway_polynomials/conway_polynomials-0.10-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/conway_polynomials-0.10-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "conway_polynomials-0.10-py3-none-any.whl",
+    "sha256": "a354b4ac0a9985da75e2ac6ec6d7de2902396eff48913eeed86a962486171c28"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/c/cppy/cppy-1.3.1-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/cppy/cppy-1.3.1-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/cppy/cppy-1.3.1-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/cppy/cppy-1.3.1-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/cppy-1.3.1-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "cppy-1.3.1-py3-none-any.whl",
+    "sha256": "7ca132b6ef6187384738804bd3a453d4eab7e3274df6dcd35e5d92aae3404717"
+  },
+  {
+    "type": "file",
+    "url": "https://curl.se/download/curl-8.16.0.tar.bz2",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/curl/curl-8.16.0.tar.bz2",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/curl/curl-8.16.0.tar.bz2",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/curl/curl-8.16.0.tar.bz2",
+      "https://github.com/sagemath/sage/releases/download/10.9/curl-8.16.0.tar.bz2"
+    ],
+    "dest": "upstream",
+    "dest-filename": "curl-8.16.0.tar.bz2",
+    "sha256": "9459180ab4933b30d0778ddd71c91fe2911fab731c46e59b3f4c8385b1596c91"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/source/c/cvxopt/cvxopt-1.3.3.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/cvxopt/cvxopt-1.3.3.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/cvxopt/cvxopt-1.3.3.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/cvxopt/cvxopt-1.3.3.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/cvxopt-1.3.3.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "cvxopt-1.3.3.tar.gz",
+    "sha256": "8059cef41f1f115c87bc9b75fec9f86db95e7f0afcf03a52d619ba433e443bcb"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/source/c/cycler/cycler-0.12.1.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/cycler/cycler-0.12.1.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/cycler/cycler-0.12.1.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/cycler/cycler-0.12.1.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/cycler-0.12.1.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "cycler-0.12.1.tar.gz",
+    "sha256": "88bb128f02ba341da8ef447245a9e138fae777f6a23943da4540077d3601eb1c"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/source/c/cypari2/cypari2-2.2.4.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/cypari/cypari2-2.2.4.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/cypari/cypari2-2.2.4.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/cypari/cypari2-2.2.4.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/cypari2-2.2.4.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "cypari2-2.2.4.tar.gz",
+    "sha256": "f9f0e994a9a0b064619320411e1d9c303158847e055b58082efdade5ac97f613"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/source/c/cysignals/cysignals-1.12.6.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/cysignals/cysignals-1.12.6.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/cysignals/cysignals-1.12.6.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/cysignals/cysignals-1.12.6.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/cysignals-1.12.6.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "cysignals-1.12.6.tar.gz",
+    "sha256": "3ef3a37bdb244821b85475a08e2762ca1019570b369e321504995fa9a54675ce"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/source/c/cython/cython-3.2.4.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/cython/cython-3.2.4.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/cython/cython-3.2.4.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/cython/cython-3.2.4.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/cython-3.2.4.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "cython-3.2.4.tar.gz",
+    "sha256": "84226ecd313b233da27dc2eb3601b4f222b8209c3a7216d8733b031da1dc64e6"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py2.py3/p/python_dateutil/python_dateutil-2.9.0.post0-py2.py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/dateutil/python_dateutil-2.9.0.post0-py2.py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/dateutil/python_dateutil-2.9.0.post0-py2.py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/dateutil/python_dateutil-2.9.0.post0-py2.py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/python_dateutil-2.9.0.post0-py2.py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "python_dateutil-2.9.0.post0-py2.py3-none-any.whl",
+    "sha256": "a8b2bc7bffae282281c8140a97d3aa9c14da0b136dfe83f850eea9a5f7470427"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/d/debugpy/debugpy-1.8.20-py2.py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/debugpy/debugpy-1.8.20-py2.py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/debugpy/debugpy-1.8.20-py2.py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/debugpy/debugpy-1.8.20-py2.py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/debugpy-1.8.20-py2.py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "debugpy-1.8.20-py2.py3-none-any.whl",
+    "sha256": "5be9bed9ae3be00665a06acaa48f8329d2b9632f15fd09f6a9a8c8d9907e54d7"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/source/d/decorator/decorator-5.2.1.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/decorator/decorator-5.2.1.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/decorator/decorator-5.2.1.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/decorator/decorator-5.2.1.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/decorator-5.2.1.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "decorator-5.2.1.tar.gz",
+    "sha256": "65f266143752f734b0a7cc83c46f4618af75b8c5911b00ccb61d0ac9b6da0360"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/source/d/defusedxml/defusedxml-0.7.1.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/defusedxml/defusedxml-0.7.1.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/defusedxml/defusedxml-0.7.1.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/defusedxml/defusedxml-0.7.1.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/defusedxml-0.7.1.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "defusedxml-0.7.1.tar.gz",
+    "sha256": "1bb3032db185915b62d7c6209c5a8792be6a32ab2fedacc84e01b52c51aa3e69"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py2.py3/d/distlib/distlib-0.4.0-py2.py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/distlib/distlib-0.4.0-py2.py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/distlib/distlib-0.4.0-py2.py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/distlib/distlib-0.4.0-py2.py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/distlib-0.4.0-py2.py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "distlib-0.4.0-py2.py3-none-any.whl",
+    "sha256": "9659f7d87e46584a30b5780e43ac7a2143098441670ff0a49d5f9034c54a6c16"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/d/docutils/docutils-0.22.4-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/docutils/docutils-0.22.4-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/docutils/docutils-0.22.4-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/docutils/docutils-0.22.4-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/docutils-0.22.4-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "docutils-0.22.4-py3-none-any.whl",
+    "sha256": "d0013f540772d1420576855455d050a2180186c91c15779301ac2ccb3eeb68de"
+  },
+  {
+    "type": "file",
+    "url": "https://common-lisp.net/project/ecl/static/files/release/ecl-24.5.10.tgz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/ecl/ecl-24.5.10.tgz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/ecl/ecl-24.5.10.tgz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/ecl/ecl-24.5.10.tgz",
+      "https://github.com/sagemath/sage/releases/download/10.9/ecl-24.5.10.tgz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "ecl-24.5.10.tgz",
+    "sha256": "e4ea65bb1861e0e495386bfa8bc673bd014e96d3cf9d91e9038f91435cbe622b"
+  },
+  {
+    "type": "file",
+    "url": "https://github.com/JohnCremona/eclib/releases/download/20250627/eclib-20250627.tar.bz2",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/eclib/eclib-20250627.tar.bz2",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/eclib/eclib-20250627.tar.bz2",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/eclib/eclib-20250627.tar.bz2",
+      "https://github.com/sagemath/sage/releases/download/10.9/eclib-20250627.tar.bz2"
+    ],
+    "dest": "upstream",
+    "dest-filename": "eclib-20250627.tar.bz2",
+    "sha256": "b88d4b52612e491c5415946d9e35f2062ca1015ee7fbbe0b61f158fa74cb4bc9"
+  },
+  {
+    "type": "file",
+    "url": "https://gitlab.inria.fr/zimmerma/ecm/uploads/ad3e5019fef98819ceae58b78f4cce93/ecm-7.0.6.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/ecm/ecm-7.0.6.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/ecm/ecm-7.0.6.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/ecm/ecm-7.0.6.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/ecm-7.0.6.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "ecm-7.0.6.tar.gz",
+    "sha256": "7d20ece61ab6a20ad85f2c18064cabd77dc46a96ff894b5220dbb16e4666e8a5"
+  },
+  {
+    "type": "file",
+    "url": "https://mirrors.mit.edu/sage/spkg/upstream/elliptic_curves/elliptic_curves-0.8.1.tar.bz2",
+    "mirror-urls": [
+      "https://mirror.koddos.net/sagemath/spkg/upstream/elliptic_curves/elliptic_curves-0.8.1.tar.bz2",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/elliptic_curves/elliptic_curves-0.8.1.tar.bz2",
+      "https://github.com/sagemath/sage/releases/download/10.9/elliptic_curves-0.8.1.tar.bz2"
+    ],
+    "dest": "upstream",
+    "dest-filename": "elliptic_curves-0.8.1.tar.bz2",
+    "sha256": "5fba5470d9d91f06282ed5edfc45bf0ea1c5f7c8d4837c46234b17be1481fd50"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/e/execnet/execnet-2.1.2-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/execnet/execnet-2.1.2-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/execnet/execnet-2.1.2-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/execnet/execnet-2.1.2-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/execnet-2.1.2-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "execnet-2.1.2-py3-none-any.whl",
+    "sha256": "67fba928dd5a544b783f6056f449e5e3931a5c378b128bc18501f7ea79e296ec"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py2.py3/e/executing/executing-2.2.1-py2.py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/executing/executing-2.2.1-py2.py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/executing/executing-2.2.1-py2.py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/executing/executing-2.2.1-py2.py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/executing-2.2.1-py2.py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "executing-2.2.1-py2.py3-none-any.whl",
+    "sha256": "760643d3452b4d777d295bb167ccc74c64a81df23fb5e08eff250c425a4b2017"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/source/f/fastjsonschema/fastjsonschema-2.21.2.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/fastjsonschema/fastjsonschema-2.21.2.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/fastjsonschema/fastjsonschema-2.21.2.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/fastjsonschema/fastjsonschema-2.21.2.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/fastjsonschema-2.21.2.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "fastjsonschema-2.21.2.tar.gz",
+    "sha256": "b1eb43748041c880796cd077f1a07c3d94e93ae84bba5ed36800a33554ae05de"
+  },
+  {
+    "type": "file",
+    "url": "https://github.com/mkoeppe/fflas-ffpack/releases/download/v2.5.0%2Bsage-2024-05-18b/fflas-ffpack-2.5.0.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/fflas_ffpack/fflas_ffpack-2.5.0+sage-2024-05-18b.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/fflas_ffpack/fflas_ffpack-2.5.0+sage-2024-05-18b.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/fflas_ffpack/fflas_ffpack-2.5.0+sage-2024-05-18b.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/fflas_ffpack-2.5.0+sage-2024-05-18b.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "fflas_ffpack-2.5.0+sage-2024-05-18b.tar.gz",
+    "sha256": "12f79262c0971ee7ca93134785b610b128dc855c0bb840471d9eea57dd1778b3"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/f/filelock/filelock-3.25.2-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/filelock/filelock-3.25.2-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/filelock/filelock-3.25.2-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/filelock/filelock-3.25.2-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/filelock-3.25.2-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "filelock-3.25.2-py3-none-any.whl",
+    "sha256": "ca8afb0da15f229774c9ad1b455ed96e85a81373065fb10446672f64444ddf70"
+  },
+  {
+    "type": "file",
+    "url": "https://github.com/flintlib/flint/releases/download/v3.4.0/flint-3.4.0.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/flint/flint-3.4.0.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/flint/flint-3.4.0.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/flint/flint-3.4.0.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/flint-3.4.0.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "flint-3.4.0.tar.gz",
+    "sha256": "9497679804dead926e3affeb8d4c58739d1c7684d60c2c12827550d28e454a33"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/f/flit_core/flit_core-3.12.0-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/flit_core/flit_core-3.12.0-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/flit_core/flit_core-3.12.0-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/flit_core/flit_core-3.12.0-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/flit_core-3.12.0-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "flit_core-3.12.0-py3-none-any.whl",
+    "sha256": "e7a0304069ea895172e3c7bb703292e992c5d1555dd1233ab7b5621b5b69e62c"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/source/f/fonttools/fonttools-4.62.1.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/fonttools/fonttools-4.62.1.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/fonttools/fonttools-4.62.1.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/fonttools/fonttools-4.62.1.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/fonttools-4.62.1.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "fonttools-4.62.1.tar.gz",
+    "sha256": "e54c75fd6041f1122476776880f7c3c3295ffa31962dc6ebe2543c00dca58b5d"
+  },
+  {
+    "type": "file",
+    "url": "https://github.com/fplll/fplll/releases/download/5.5.0/fplll-5.5.0.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/fplll/fplll-5.5.0.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/fplll/fplll-5.5.0.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/fplll/fplll-5.5.0.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/fplll-5.5.0.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "fplll-5.5.0.tar.gz",
+    "sha256": "f0af6bdd0ebd5871e87ff3ef7737cb5360b1e38181a4e5a8c1236f3476fec3b2"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/source/f/fpylll/fpylll-0.6.4.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/fpylll/fpylll-0.6.4.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/fpylll/fpylll-0.6.4.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/fpylll/fpylll-0.6.4.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/fpylll-0.6.4.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "fpylll-0.6.4.tar.gz",
+    "sha256": "711d60d8ada46a410932cc45587728b4c7f4ea38a9b8d0be061f5ce098632ecd"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/f/fqdn/fqdn-1.5.1-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/fqdn/fqdn-1.5.1-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/fqdn/fqdn-1.5.1-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/fqdn/fqdn-1.5.1-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/fqdn-1.5.1-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "fqdn-1.5.1-py3-none-any.whl",
+    "sha256": "3a179af3761e4df6eb2e026ff9e1a3033d3587bf980a0b1b2e1e5d08d7358014"
+  },
+  {
+    "type": "file",
+    "url": "https://download.savannah.gnu.org/releases/freetype/freetype-2.10.4.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/freetype/freetype-2.10.4.tar.bz2",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/freetype/freetype-2.10.4.tar.bz2",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/freetype/freetype-2.10.4.tar.bz2",
+      "https://github.com/sagemath/sage/releases/download/10.9/freetype-2.10.4.tar.bz2"
+    ],
+    "dest": "upstream",
+    "dest-filename": "freetype-2.10.4.tar.bz2",
+    "sha256": "5eab795ebb23ac77001cfb68b7d4d50b5d6c7469247b0b01b2c953269f658dac"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/f/furo/furo-2025.12.19-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/furo/furo-2025.12.19-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/furo/furo-2025.12.19-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/furo/furo-2025.12.19-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/furo-2025.12.19-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "furo-2025.12.19-py3-none-any.whl",
+    "sha256": "bb0ead5309f9500130665a26bee87693c41ce4dbdff864dbfb6b0dae4673d24f"
+  },
+  {
+    "type": "file",
+    "url": "https://github.com/gap-system/gap/releases/download/v4.15.1/gap-4.15.1.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/gap/gap-4.15.1.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/gap/gap-4.15.1.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/gap/gap-4.15.1.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/gap-4.15.1.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "gap-4.15.1.tar.gz",
+    "sha256": "6049d53e99b12e25c2d848db21ac4a06380a46fe4c4157243d556fe06930042c"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/source/g/gast/gast-0.7.0.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/gast/gast-0.7.0.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/gast/gast-0.7.0.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/gast/gast-0.7.0.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/gast-0.7.0.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "gast-0.7.0.tar.gz",
+    "sha256": "0bb14cd1b806722e91ddbab6fb86bba148c22b40e7ff11e248974e04c8adfdae"
+  },
+  {
+    "type": "file",
+    "url": "https://github.com/bdwgc/bdwgc/releases/download/v8.2.12/gc-8.2.12.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/gc/gc-8.2.12.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/gc/gc-8.2.12.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/gc/gc-8.2.12.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/gc-8.2.12.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "gc-8.2.12.tar.gz",
+    "sha256": "42e5194ad06ab6ffb806c83eb99c03462b495d979cda782f3c72c08af833cd4e"
+  },
+  {
+    "type": "file",
+    "url": "https://github.com/iains/gcc-14-branch/archive/refs/tags/gcc-14.2-darwin-r2.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/gcc/gcc-14.2.0.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/gcc/gcc-14.2.0.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/gcc/gcc-14.2.0.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/gcc-14.2.0.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "gcc-14.2.0.tar.gz",
+    "sha256": "23c2a1b2ce01e9d51948339869453229173c6889758137e7e517b545ae8bfc02"
+  },
+  {
+    "type": "file",
+    "url": "ftp://ftp.gnu.org/gnu/gengetopt/gengetopt-2.23.tar.xz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/gengetopt/gengetopt-2.23.tar.xz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/gengetopt/gengetopt-2.23.tar.xz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/gengetopt/gengetopt-2.23.tar.xz",
+      "https://github.com/sagemath/sage/releases/download/10.9/gengetopt-2.23.tar.xz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "gengetopt-2.23.tar.xz",
+    "sha256": "b941aec9011864978dd7fdeb052b1943535824169d2aa2b0e7eae9ab807584ac"
+  },
+  {
+    "type": "file",
+    "url": "https://gitlab.inria.fr/gf2x/gf2x/uploads/c46b1047ba841c20d1225ae73ad6e4cd/gf2x-1.3.0.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/gf2x/gf2x-1.3.0.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/gf2x/gf2x-1.3.0.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/gf2x/gf2x-1.3.0.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/gf2x-1.3.0.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "gf2x-1.3.0.tar.gz",
+    "sha256": "9472cd651972a1de38e3c4c47697a86e0ecf19d7d33454d4bc2a62bc85841b59"
+  },
+  {
+    "type": "file",
+    "url": "https://mirrors.mit.edu/sage/spkg/upstream/gfan/gfan0.6.2.tar.gz",
+    "mirror-urls": [
+      "https://mirror.koddos.net/sagemath/spkg/upstream/gfan/gfan0.6.2.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/gfan/gfan0.6.2.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/gfan0.6.2.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "gfan0.6.2.tar.gz",
+    "sha256": "a674d5e5dc43634397de0d55dd5da3c32bd358d05f72b73a50e62c1a1686f10a"
+  },
+  {
+    "type": "file",
+    "url": "https://github.com/linbox-team/givaro/releases/download/v4.2.1/givaro-4.2.1.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/givaro/givaro-4.2.1.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/givaro/givaro-4.2.1.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/givaro/givaro-4.2.1.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/givaro-4.2.1.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "givaro-4.2.1.tar.gz",
+    "sha256": "feefb7445842ceb756f8bb13900d975b530551e488a2ae174bda7b636251de43"
+  },
+  {
+    "type": "file",
+    "url": "https://ftp.gnu.org/gnu/glpk/glpk-5.0.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/glpk/glpk-5.0.tar.bz2",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/glpk/glpk-5.0.tar.bz2",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/glpk/glpk-5.0.tar.bz2",
+      "https://github.com/sagemath/sage/releases/download/10.9/glpk-5.0.tar.bz2"
+    ],
+    "dest": "upstream",
+    "dest-filename": "glpk-5.0.tar.bz2",
+    "sha256": "4a1013eebb50f728fc601bdd833b0b2870333c3b3e5a816eeba921d95bec6f15"
+  },
+  {
+    "type": "file",
+    "url": "https://gmplib.org/download/gmp/gmp-6.3.0.tar.xz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/gmp/gmp-6.3.0.tar.xz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/gmp/gmp-6.3.0.tar.xz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/gmp/gmp-6.3.0.tar.xz",
+      "https://github.com/sagemath/sage/releases/download/10.9/gmp-6.3.0.tar.xz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "gmp-6.3.0.tar.xz",
+    "sha256": "a3c2b80201b89e68616f4ad30bc66aee4927c3ce50e33929ca819d5c43538898"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/source/g/gmpy2/gmpy2-2.3.0.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/gmpy2/gmpy2-2.3.0.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/gmpy2/gmpy2-2.3.0.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/gmpy2/gmpy2-2.3.0.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/gmpy2-2.3.0.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "gmpy2-2.3.0.tar.gz",
+    "sha256": "2d943cc9051fcd6b15b2a09369e2f7e18c526bc04c210782e4da61b62495eb4a"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/g/gnumake_tokenpool/gnumake_tokenpool-0.0.9-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/gnumake_tokenpool/gnumake_tokenpool-0.0.9-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/gnumake_tokenpool/gnumake_tokenpool-0.0.9-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/gnumake_tokenpool/gnumake_tokenpool-0.0.9-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/gnumake_tokenpool-0.0.9-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "gnumake_tokenpool-0.0.9-py3-none-any.whl",
+    "sha256": "e2cf33abe59ed49e46ce5dd7174c2e5a7644408bd9648048dadb19ea6a3b7704"
+  },
+  {
+    "type": "file",
+    "url": "https://github.com/sagemath/sage-package/releases/download/tars/graphs-20210214.tar.bz2",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/graphs/graphs-20210214.tar.bz2",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/graphs/graphs-20210214.tar.bz2",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/graphs/graphs-20210214.tar.bz2",
+      "https://github.com/sagemath/sage/releases/download/10.9/graphs-20210214.tar.bz2"
+    ],
+    "dest": "upstream",
+    "dest-filename": "graphs-20210214.tar.bz2",
+    "sha256": "07237c0d9853611505c389fd7bb92500c8743f5631babb4d0f45dfd8332f3741"
+  },
+  {
+    "type": "file",
+    "url": "https://ftp.gnu.org/gnu/gsl/gsl-2.7.1.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/gsl/gsl-2.7.1.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/gsl/gsl-2.7.1.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/gsl/gsl-2.7.1.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/gsl-2.7.1.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "gsl-2.7.1.tar.gz",
+    "sha256": "dcb0fbd43048832b757ff9942691a8dd70026d5da0ff85601e52687f6deeb34b"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/h/h11/h11-0.16.0-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/h11/h11-0.16.0-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/h11/h11-0.16.0-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/h11/h11-0.16.0-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/h11-0.16.0-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "h11-0.16.0-py3-none-any.whl",
+    "sha256": "63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/source/h/hatch_fancy_pypi_readme/hatch_fancy_pypi_readme-25.1.0.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/hatch_readme/hatch_fancy_pypi_readme-25.1.0.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/hatch_readme/hatch_fancy_pypi_readme-25.1.0.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/hatch_readme/hatch_fancy_pypi_readme-25.1.0.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/hatch_fancy_pypi_readme-25.1.0.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "hatch_fancy_pypi_readme-25.1.0.tar.gz",
+    "sha256": "9c58ed3dff90d51f43414ce37009ad1d5b0f08ffc9fc216998a06380f01c0045"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/source/h/hatch_vcs/hatch_vcs-0.5.0.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/hatch_vcs/hatch_vcs-0.5.0.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/hatch_vcs/hatch_vcs-0.5.0.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/hatch_vcs/hatch_vcs-0.5.0.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/hatch_vcs-0.5.0.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "hatch_vcs-0.5.0.tar.gz",
+    "sha256": "0395fa126940340215090c344a2bf4e2a77bcbe7daab16f41b37b98c95809ff9"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/h/hatchling/hatchling-1.29.0-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/hatchling/hatchling-1.29.0-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/hatchling/hatchling-1.29.0-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/hatchling/hatchling-1.29.0-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/hatchling-1.29.0-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "hatchling-1.29.0-py3-none-any.whl",
+    "sha256": "50af9343281f34785fab12da82e445ed987a6efb34fd8c2fc0f6e6630dbcc1b0"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/h/httpcore/httpcore-1.0.9-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/httpcore/httpcore-1.0.9-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/httpcore/httpcore-1.0.9-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/httpcore/httpcore-1.0.9-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/httpcore-1.0.9-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "httpcore-1.0.9-py3-none-any.whl",
+    "sha256": "2d400746a40668fc9dec9810239072b40b4484b640a8c38fd654a024c7a1bf55"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/h/httpx/httpx-0.28.1-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/httpx/httpx-0.28.1-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/httpx/httpx-0.28.1-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/httpx/httpx-0.28.1-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/httpx-0.28.1-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "httpx-0.28.1-py3-none-any.whl",
+    "sha256": "d909fcccc110f8c7faf814ca82a9a4d816bc5a6dbfea25d6591d6985b8ba59ad"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/h/hypothesis/hypothesis-6.151.10-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/hypothesis/hypothesis-6.151.10-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/hypothesis/hypothesis-6.151.10-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/hypothesis/hypothesis-6.151.10-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/hypothesis-6.151.10-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "hypothesis-6.151.10-py3-none-any.whl",
+    "sha256": "b0d7728f0c8c2be009f89fcdd6066f70c5439aa0f94adbb06e98261d05f49b05"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/i/idna/idna-3.11-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/idna/idna-3.11-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/idna/idna-3.11-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/idna/idna-3.11-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/idna-3.11-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "idna-3.11-py3-none-any.whl",
+    "sha256": "771a87f49d9defaf64091e6e6fe9c18d4833f140bd19464795bc32d966ca37ea"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py2.py3/i/imagesize/imagesize-2.0.0-py2.py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/imagesize/imagesize-2.0.0-py2.py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/imagesize/imagesize-2.0.0-py2.py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/imagesize/imagesize-2.0.0-py2.py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/imagesize-2.0.0-py2.py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "imagesize-2.0.0-py2.py3-none-any.whl",
+    "sha256": "5667c5bbb57ab3f1fa4bc366f4fbc971db3d5ed011fd2715fd8001f782718d96"
+  },
+  {
+    "type": "file",
+    "url": "https://mirrors.mit.edu/sage/spkg/upstream/iml/iml-1.0.4p2.tar.bz2",
+    "mirror-urls": [
+      "https://mirror.koddos.net/sagemath/spkg/upstream/iml/iml-1.0.4p2.tar.bz2",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/iml/iml-1.0.4p2.tar.bz2",
+      "https://github.com/sagemath/sage/releases/download/10.9/iml-1.0.4p2.tar.bz2"
+    ],
+    "dest": "upstream",
+    "dest-filename": "iml-1.0.4p2.tar.bz2",
+    "sha256": "220161bbe4b54b24fcffc6c9117c8c8c09f2f13a9e2351cc2ef0dbac33bd418a"
+  },
+  {
+    "type": "file",
+    "url": "https://ftpmirror.gnu.org/gnu/texinfo/texinfo-7.2.tar.xz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/info/texinfo-7.2.tar.xz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/info/texinfo-7.2.tar.xz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/info/texinfo-7.2.tar.xz",
+      "https://github.com/sagemath/sage/releases/download/10.9/texinfo-7.2.tar.xz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "texinfo-7.2.tar.xz",
+    "sha256": "0329d7788fbef113fa82cb80889ca197a344ce0df7646fe000974c5d714363a6"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/i/iniconfig/iniconfig-2.3.0-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/iniconfig/iniconfig-2.3.0-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/iniconfig/iniconfig-2.3.0-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/iniconfig/iniconfig-2.3.0-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/iniconfig-2.3.0-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "iniconfig-2.3.0-py3-none-any.whl",
+    "sha256": "f631c04d2c48c52b84d0d0549c99ff3859c98df65b3101406327ecc7d53fbf12"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/source/i/ipykernel/ipykernel-7.2.0.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/ipykernel/ipykernel-7.2.0.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/ipykernel/ipykernel-7.2.0.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/ipykernel/ipykernel-7.2.0.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/ipykernel-7.2.0.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "ipykernel-7.2.0.tar.gz",
+    "sha256": "18ed160b6dee2cbb16e5f3575858bc19d8f1fe6046a9a680c708494ce31d909e"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/i/ipympl/ipympl-0.10.0-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/ipympl/ipympl-0.10.0-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/ipympl/ipympl-0.10.0-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/ipympl/ipympl-0.10.0-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/ipympl-0.10.0-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "ipympl-0.10.0-py3-none-any.whl",
+    "sha256": "a09c4f0ff86490cc62aed45e53b912fb706e3ec3506c4a51ce4a670d6667f5ce"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/source/i/ipython/ipython-9.12.0.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/ipython/ipython-9.12.0.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/ipython/ipython-9.12.0.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/ipython/ipython-9.12.0.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/ipython-9.12.0.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "ipython-9.12.0.tar.gz",
+    "sha256": "01daa83f504b693ba523b5a407246cabde4eb4513285a3c6acaff11a66735ee4"
+  },
+  {
+    "type": "file",
+    "url": "https://mirrors.mit.edu/sage/spkg/upstream/ipython_genutils/ipython_genutils-0.2.0.tar.gz",
+    "mirror-urls": [
+      "https://mirror.koddos.net/sagemath/spkg/upstream/ipython_genutils/ipython_genutils-0.2.0.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/ipython_genutils/ipython_genutils-0.2.0.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/ipython_genutils-0.2.0.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "ipython_genutils-0.2.0.tar.gz",
+    "sha256": "eb2e116e75ecef9d4d228fdc66af54269afa26ab4463042e33785b887c628ba8"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/i/ipython_pygments_lexers/ipython_pygments_lexers-1.1.1-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/ipython_pygments_lexers/ipython_pygments_lexers-1.1.1-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/ipython_pygments_lexers/ipython_pygments_lexers-1.1.1-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/ipython_pygments_lexers/ipython_pygments_lexers-1.1.1-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/ipython_pygments_lexers-1.1.1-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "ipython_pygments_lexers-1.1.1-py3-none-any.whl",
+    "sha256": "a9462224a505ade19a605f71f8fa63c2048833ce50abc86768a0d81d876dc81c"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/source/i/ipywidgets/ipywidgets-8.1.8.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/ipywidgets/ipywidgets-8.1.8.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/ipywidgets/ipywidgets-8.1.8.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/ipywidgets/ipywidgets-8.1.8.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/ipywidgets-8.1.8.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "ipywidgets-8.1.8.tar.gz",
+    "sha256": "61f969306b95f85fba6b6986b7fe45d73124d1d9e3023a8068710d47a22ea668"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/i/isoduration/isoduration-20.11.0-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/isoduration/isoduration-20.11.0-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/isoduration/isoduration-20.11.0-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/isoduration/isoduration-20.11.0-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/isoduration-20.11.0-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "isoduration-20.11.0-py3-none-any.whl",
+    "sha256": "b2904c2a4228c3d44f409c8ae8e2370eb21a26f7ac2ec5446df141dde3452042"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/source/j/jedi/jedi-0.19.2.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/jedi/jedi-0.19.2.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/jedi/jedi-0.19.2.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/jedi/jedi-0.19.2.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/jedi-0.19.2.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "jedi-0.19.2.tar.gz",
+    "sha256": "4770dc3de41bde3966b02eb84fbcf557fb33cce26ad23da12c742fb50ecb11f0"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/j/jinja2/jinja2-3.1.6-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/jinja2/jinja2-3.1.6-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/jinja2/jinja2-3.1.6-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/jinja2/jinja2-3.1.6-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/jinja2-3.1.6-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "jinja2-3.1.6-py3-none-any.whl",
+    "sha256": "85ece4451f492d0c13c5dd7c13a64681a86afae63a5f347908daf103ce6d2f67"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/j/json5/json5-0.14.0-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/json5/json5-0.14.0-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/json5/json5-0.14.0-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/json5/json5-0.14.0-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/json5-0.14.0-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "json5-0.14.0-py3-none-any.whl",
+    "sha256": "56cf861bab076b1178eb8c92e1311d273a9b9acea2ccc82c276abf839ebaef3a"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/j/jsonpointer/jsonpointer-3.1.1-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/jsonpointer/jsonpointer-3.1.1-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/jsonpointer/jsonpointer-3.1.1-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/jsonpointer/jsonpointer-3.1.1-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/jsonpointer-3.1.1-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "jsonpointer-3.1.1-py3-none-any.whl",
+    "sha256": "8ff8b95779d071ba472cf5bc913028df06031797532f08a7d5b602d8b2a488ca"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/j/jsonschema/jsonschema-4.26.0-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/jsonschema/jsonschema-4.26.0-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/jsonschema/jsonschema-4.26.0-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/jsonschema/jsonschema-4.26.0-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/jsonschema-4.26.0-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "jsonschema-4.26.0-py3-none-any.whl",
+    "sha256": "d489f15263b8d200f8387e64b4c3a75f06629559fb73deb8fdfb525f2dab50ce"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/j/jsonschema_specifications/jsonschema_specifications-2025.9.1-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/jsonschema_specifications/jsonschema_specifications-2025.9.1-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/jsonschema_specifications/jsonschema_specifications-2025.9.1-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/jsonschema_specifications/jsonschema_specifications-2025.9.1-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/jsonschema_specifications-2025.9.1-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "jsonschema_specifications-2025.9.1-py3-none-any.whl",
+    "sha256": "98802fee3a11ee76ecaca44429fda8a41bff98b00a0f2838151b113f210cc6fe"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/j/jupyter_client/jupyter_client-8.8.0-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/jupyter_client/jupyter_client-8.8.0-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/jupyter_client/jupyter_client-8.8.0-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/jupyter_client/jupyter_client-8.8.0-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/jupyter_client-8.8.0-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "jupyter_client-8.8.0-py3-none-any.whl",
+    "sha256": "f93a5b99c5e23a507b773d3a1136bd6e16c67883ccdbd9a829b0bbdb98cd7d7a"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/source/j/jupyter_core/jupyter_core-5.9.1.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/jupyter_core/jupyter_core-5.9.1.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/jupyter_core/jupyter_core-5.9.1.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/jupyter_core/jupyter_core-5.9.1.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/jupyter_core-5.9.1.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "jupyter_core-5.9.1.tar.gz",
+    "sha256": "4d09aaff303b9566c3ce657f580bd089ff5c91f5f89cf7d8846c3cdf465b5508"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/j/jupyter_events/jupyter_events-0.12.0-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/jupyter_events/jupyter_events-0.12.0-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/jupyter_events/jupyter_events-0.12.0-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/jupyter_events/jupyter_events-0.12.0-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/jupyter_events-0.12.0-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "jupyter_events-0.12.0-py3-none-any.whl",
+    "sha256": "6464b2fa5ad10451c3d35fabc75eab39556ae1e2853ad0c0cc31b656731a97fb"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/j/jupyter_lsp/jupyter_lsp-2.3.0-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/jupyter_lsp/jupyter_lsp-2.3.0-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/jupyter_lsp/jupyter_lsp-2.3.0-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/jupyter_lsp/jupyter_lsp-2.3.0-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/jupyter_lsp-2.3.0-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "jupyter_lsp-2.3.0-py3-none-any.whl",
+    "sha256": "e914a3cb2addf48b1c7710914771aaf1819d46b2e5a79b0f917b5478ec93f34f"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/j/jupyter_server/jupyter_server-2.17.0-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/jupyter_server/jupyter_server-2.17.0-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/jupyter_server/jupyter_server-2.17.0-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/jupyter_server/jupyter_server-2.17.0-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/jupyter_server-2.17.0-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "jupyter_server-2.17.0-py3-none-any.whl",
+    "sha256": "e8cb9c7db4251f51ed307e329b81b72ccf2056ff82d50524debde1ee1870e13f"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/j/jupyter_server_terminals/jupyter_server_terminals-0.5.4-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/jupyter_server_terminals/jupyter_server_terminals-0.5.4-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/jupyter_server_terminals/jupyter_server_terminals-0.5.4-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/jupyter_server_terminals/jupyter_server_terminals-0.5.4-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/jupyter_server_terminals-0.5.4-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "jupyter_server_terminals-0.5.4-py3-none-any.whl",
+    "sha256": "55be353fc74a80bc7f3b20e6be50a55a61cd525626f578dcb66a5708e2007d14"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/source/j/jupyter_sphinx/jupyter_sphinx-0.5.3.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/jupyter_sphinx/jupyter_sphinx-0.5.3.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/jupyter_sphinx/jupyter_sphinx-0.5.3.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/jupyter_sphinx/jupyter_sphinx-0.5.3.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/jupyter_sphinx-0.5.3.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "jupyter_sphinx-0.5.3.tar.gz",
+    "sha256": "2e23699a3a1cf5db31b10981da5aa32606ee730f6b73a844d1e76d800756af56"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/j/jupyterlab/jupyterlab-4.5.6-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/jupyterlab/jupyterlab-4.5.6-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/jupyterlab/jupyterlab-4.5.6-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/jupyterlab/jupyterlab-4.5.6-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/jupyterlab-4.5.6-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "jupyterlab-4.5.6-py3-none-any.whl",
+    "sha256": "d6b3dac883aa4d9993348e0f8e95b24624f75099aed64eab6a4351a9cdd1e580"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/j/jupyterlab_mathjax2/jupyterlab_mathjax2-4.0.0-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/jupyterlab_mathjax2/jupyterlab_mathjax2-4.0.0-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/jupyterlab_mathjax2/jupyterlab_mathjax2-4.0.0-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/jupyterlab_mathjax2/jupyterlab_mathjax2-4.0.0-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/jupyterlab_mathjax2-4.0.0-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "jupyterlab_mathjax2-4.0.0-py3-none-any.whl",
+    "sha256": "c65c401ee5638e7cbf1223ba95aceed8b26a2a3e48fd1d585a10dd95b9327a8f"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/j/jupyterlab_pygments/jupyterlab_pygments-0.3.0-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/jupyterlab_pygments/jupyterlab_pygments-0.3.0-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/jupyterlab_pygments/jupyterlab_pygments-0.3.0-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/jupyterlab_pygments/jupyterlab_pygments-0.3.0-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/jupyterlab_pygments-0.3.0-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "jupyterlab_pygments-0.3.0-py3-none-any.whl",
+    "sha256": "841a89020971da1d8693f1a99997aefc5dc424bb1b251fd6322462a1b8842780"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/j/jupyterlab_server/jupyterlab_server-2.28.0-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/jupyterlab_server/jupyterlab_server-2.28.0-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/jupyterlab_server/jupyterlab_server-2.28.0-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/jupyterlab_server/jupyterlab_server-2.28.0-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/jupyterlab_server-2.28.0-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "jupyterlab_server-2.28.0-py3-none-any.whl",
+    "sha256": "e4355b148fdcf34d312bbbc80f22467d6d20460e8b8736bf235577dd18506968"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/j/jupyterlab_widgets/jupyterlab_widgets-3.0.16-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/jupyterlab_widgets/jupyterlab_widgets-3.0.16-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/jupyterlab_widgets/jupyterlab_widgets-3.0.16-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/jupyterlab_widgets/jupyterlab_widgets-3.0.16-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/jupyterlab_widgets-3.0.16-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "jupyterlab_widgets-3.0.16-py3-none-any.whl",
+    "sha256": "45fa36d9c6422cf2559198e4db481aa243c7a32d9926b500781c830c80f7ecf8"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/source/k/kiwisolver/kiwisolver-1.5.0.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/kiwisolver/kiwisolver-1.5.0.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/kiwisolver/kiwisolver-1.5.0.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/kiwisolver/kiwisolver-1.5.0.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/kiwisolver-1.5.0.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "kiwisolver-1.5.0.tar.gz",
+    "sha256": "d4193f3d9dc3f6f79aaed0e5637f45d98850ebf01f7ca20e69457f3e8946b66a"
+  },
+  {
+    "type": "file",
+    "url": "https://gitlab.com/-/project/12934202/uploads/679cb360a06a713233876cd6fa0ba2fa/lcalc-2.1.0.tar.xz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/lcalc/lcalc-2.1.0.tar.xz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/lcalc/lcalc-2.1.0.tar.xz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/lcalc/lcalc-2.1.0.tar.xz",
+      "https://github.com/sagemath/sage/releases/download/10.9/lcalc-2.1.0.tar.xz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "lcalc-2.1.0.tar.xz",
+    "sha256": "eca4f7de5f1129a9cec2cd2f012a8362c8489e746f07adae3229dd8eb2541f79"
+  },
+  {
+    "type": "file",
+    "url": "https://github.com/bdwgc/libatomic_ops/releases/download/v7.10.0/libatomic_ops-7.10.0.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/libatomic_ops/libatomic_ops-7.10.0.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/libatomic_ops/libatomic_ops-7.10.0.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/libatomic_ops/libatomic_ops-7.10.0.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/libatomic_ops-7.10.0.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "libatomic_ops-7.10.0.tar.gz",
+    "sha256": "0db3ebff755db170f65e74a64ec4511812e9ee3185c232eeffeacd274190dfb0"
+  },
+  {
+    "type": "file",
+    "url": "https://github.com/miguelmarco/libbraiding/releases/download/1.3.2/libbraiding-1.3.2.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/libbraiding/libbraiding-1.3.2-actually-1.3.2.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/libbraiding/libbraiding-1.3.2-actually-1.3.2.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/libbraiding/libbraiding-1.3.2-actually-1.3.2.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/libbraiding-1.3.2-actually-1.3.2.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "libbraiding-1.3.2-actually-1.3.2.tar.gz",
+    "sha256": "d43a32e7770d5c9a89ae489c5ac353da9610a761f76745382cf7612eab046ffd"
+  },
+  {
+    "type": "file",
+    "url": "https://github.com/libffi/libffi/releases/download/v3.5.2/libffi-3.5.2.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/libffi/libffi-3.5.2.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/libffi/libffi-3.5.2.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/libffi/libffi-3.5.2.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/libffi-3.5.2.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "libffi-3.5.2.tar.gz",
+    "sha256": "f3a3082a23b37c293a4fcd1053147b371f2ff91fa7ea1b2a52e335676bac82dc"
+  },
+  {
+    "type": "file",
+    "url": "https://github.com/libgd/libgd/releases/download/gd-2.3.3/libgd-2.3.3.tar.xz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/libgd/libgd-2.3.3.tar.xz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/libgd/libgd-2.3.3.tar.xz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/libgd/libgd-2.3.3.tar.xz",
+      "https://github.com/sagemath/sage/releases/download/10.9/libgd-2.3.3.tar.xz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "libgd-2.3.3.tar.xz",
+    "sha256": "3fe822ece20796060af63b7c60acb151e5844204d289da0ce08f8fdf131e5a61"
+  },
+  {
+    "type": "file",
+    "url": "https://github.com/miguelmarco/libhomfly/releases/download/1.04/libhomfly-1.04.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/libhomfly/libhomfly-1.04.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/libhomfly/libhomfly-1.04.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/libhomfly/libhomfly-1.04.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/libhomfly-1.04.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "libhomfly-1.04.tar.gz",
+    "sha256": "659a77b4f4b53340d24a7d6a69f4219e77ab9439a6ab8afa0156b7f6bd7af64f"
+  },
+  {
+    "type": "file",
+    "url": "https://download.sourceforge.net/libpng/libpng-1.6.55.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/libpng/libpng-1.6.55.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/libpng/libpng-1.6.55.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/libpng/libpng-1.6.55.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/libpng-1.6.55.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "libpng-1.6.55.tar.gz",
+    "sha256": "4b0abab6d219e95690ebe4db7fc9aa95f4006c83baaa022373c0c8442271283d"
+  },
+  {
+    "type": "file",
+    "url": "https://github.com/linbox-team/linbox/releases/download/v1.7.1/linbox-1.7.1.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/linbox/linbox-1.7.1.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/linbox/linbox-1.7.1.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/linbox/linbox-1.7.1.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/linbox-1.7.1.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "linbox-1.7.1.tar.gz",
+    "sha256": "a2b5f910a54a46fa75b03f38ad603cae1afa973c95455813d85cf72c27553bd8"
+  },
+  {
+    "type": "file",
+    "url": "https://sites.math.rutgers.edu/~asbuch/lrcalc/lrcalc-2.1.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/lrcalc/liblrcalc-2.1.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/lrcalc/liblrcalc-2.1.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/lrcalc/liblrcalc-2.1.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/liblrcalc-2.1.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "liblrcalc-2.1.tar.gz",
+    "sha256": "996ac00e6ea8321ef09b34478f5379f613933c3254aeba624b6419b8afa5df57"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/source/l/lrcalc/lrcalc-2.1.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/lrcalc_python/lrcalc-2.1.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/lrcalc_python/lrcalc-2.1.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/lrcalc_python/lrcalc-2.1.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/lrcalc-2.1.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "lrcalc-2.1.tar.gz",
+    "sha256": "e3a0509aeda487b412b391a52e817ca36b5c063a8305e09fd54d53259dd6aaa9"
+  },
+  {
+    "type": "file",
+    "url": "https://github.com/malb/m4ri/releases/download/20260122/m4ri-20260122.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/m4ri/m4ri-20260122.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/m4ri/m4ri-20260122.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/m4ri/m4ri-20260122.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/m4ri-20260122.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "m4ri-20260122.tar.gz",
+    "sha256": "7e033ca1fd36be8861e2f67d9d124c398fc0d830209bb0226462485876346404"
+  },
+  {
+    "type": "file",
+    "url": "https://github.com/malb/m4rie/releases/download/20250128/m4rie-20250128.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/m4rie/m4rie-20250128.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/m4rie/m4rie-20250128.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/m4rie/m4rie-20250128.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/m4rie-20250128.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "m4rie-20250128.tar.gz",
+    "sha256": "96f1adafd50e6a0b51dc3aa1cb56cb6c1361ae7c10d97dc35c3fa70822a55bd7"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/source/m/markupsafe/markupsafe-3.0.3.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/markupsafe/markupsafe-3.0.3.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/markupsafe/markupsafe-3.0.3.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/markupsafe/markupsafe-3.0.3.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/markupsafe-3.0.3.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "markupsafe-3.0.3.tar.gz",
+    "sha256": "722695808f4b6457b320fdc131280796bdceb04ab50fe1795cd540799ebe1698"
+  },
+  {
+    "type": "file",
+    "url": "https://mirrors.mit.edu/sage/spkg/upstream/mathjax/mathjax-3.2.0.tar.gz",
+    "mirror-urls": [
+      "https://mirror.koddos.net/sagemath/spkg/upstream/mathjax/mathjax-3.2.0.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/mathjax/mathjax-3.2.0.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/mathjax-3.2.0.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "mathjax-3.2.0.tar.gz",
+    "sha256": "9b2ed180ff2ddb8d4ea1d00e4d14791320c35496f57073514a129c0c67f7625b"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/source/m/matplotlib/matplotlib-3.10.8.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/matplotlib/matplotlib-3.10.8.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/matplotlib/matplotlib-3.10.8.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/matplotlib/matplotlib-3.10.8.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/matplotlib-3.10.8.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "matplotlib-3.10.8.tar.gz",
+    "sha256": "2299372c19d56bcd35cf05a2738308758d32b9eaed2371898d8f5bd33f084aa3"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/source/m/matplotlib_inline/matplotlib_inline-0.2.1.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/matplotlib_inline/matplotlib_inline-0.2.1.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/matplotlib_inline/matplotlib_inline-0.2.1.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/matplotlib_inline/matplotlib_inline-0.2.1.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/matplotlib_inline-0.2.1.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "matplotlib_inline-0.2.1.tar.gz",
+    "sha256": "e1ee949c340d771fc39e241ea75683deb94762c8fa5f2927ec57c83c4dffa9fe"
+  },
+  {
+    "type": "file",
+    "url": "https://sourceforge.net/projects/maxima/files/Maxima-source/5.47.0-source/maxima-5.47.0.tar.gz/download",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/maxima/maxima-5.47.0.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/maxima/maxima-5.47.0.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/maxima/maxima-5.47.0.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/maxima-5.47.0.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "maxima-5.47.0.tar.gz",
+    "sha256": "9104021b24fd53e8c03a983509cb42e937a925e8c0c85c335d7709a14fd40f7a"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/source/m/memory_allocator/memory_allocator-0.2.0.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/memory_allocator/memory_allocator-0.2.0.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/memory_allocator/memory_allocator-0.2.0.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/memory_allocator/memory_allocator-0.2.0.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/memory_allocator-0.2.0.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "memory_allocator-0.2.0.tar.gz",
+    "sha256": "675d3c91019db98c97441de73d5c648821e5ae813f3f54cd09863d474b48fe26"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/m/meson/meson-1.10.2-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/meson/meson-1.10.2-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/meson/meson-1.10.2-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/meson/meson-1.10.2-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/meson-1.10.2-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "meson-1.10.2-py3-none-any.whl",
+    "sha256": "5f84ef186e6e788d9154db63620fc61b3ece69f643b94b43c8b9203c43d89b36"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/source/m/meson_python/meson_python-0.19.0.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/meson_python/meson_python-0.19.0.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/meson_python/meson_python-0.19.0.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/meson_python/meson_python-0.19.0.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/meson_python-0.19.0.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "meson_python-0.19.0.tar.gz",
+    "sha256": "9959d198aa69b57fcfd354a34518c6f795b781a73ed0656f4d01660160cc2553"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/source/m/mistune/mistune-3.2.0.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/mistune/mistune-3.2.0.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/mistune/mistune-3.2.0.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/mistune/mistune-3.2.0.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/mistune-3.2.0.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "mistune-3.2.0.tar.gz",
+    "sha256": "708487c8a8cdd99c9d90eb3ed4c3ed961246ff78ac82f03418f5183ab70e398a"
+  },
+  {
+    "type": "file",
+    "url": "https://ftp.gnu.org/gnu/mpc/mpc-1.3.1.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/mpc/mpc-1.3.1.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/mpc/mpc-1.3.1.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/mpc/mpc-1.3.1.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/mpc-1.3.1.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "mpc-1.3.1.tar.gz",
+    "sha256": "ab642492f5cf882b74aa0cb730cd410a81edcdbec895183ce930e706c1c759b8"
+  },
+  {
+    "type": "file",
+    "url": "https://mirrors.mit.edu/sage/spkg/upstream/mpfi/mpfi-1.5.2.tar.bz2",
+    "mirror-urls": [
+      "https://mirror.koddos.net/sagemath/spkg/upstream/mpfi/mpfi-1.5.2.tar.bz2",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/mpfi/mpfi-1.5.2.tar.bz2",
+      "https://github.com/sagemath/sage/releases/download/10.9/mpfi-1.5.2.tar.bz2"
+    ],
+    "dest": "upstream",
+    "dest-filename": "mpfi-1.5.2.tar.bz2",
+    "sha256": "c04f52cb306824b91b6d6eacf4f675b91fdee47c30f14d5b346dbfcd2492d274"
+  },
+  {
+    "type": "file",
+    "url": "https://www.mpfr.org/mpfr-current/mpfr-4.2.2.tar.bz2",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/mpfr/mpfr-4.2.2.tar.bz2",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/mpfr/mpfr-4.2.2.tar.bz2",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/mpfr/mpfr-4.2.2.tar.bz2",
+      "https://github.com/sagemath/sage/releases/download/10.9/mpfr-4.2.2.tar.bz2"
+    ],
+    "dest": "upstream",
+    "dest-filename": "mpfr-4.2.2.tar.bz2",
+    "sha256": "9ad62c7dc910303cd384ff8f1f4767a655124980bb6d8650fe62c815a231bb7b"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/source/m/mpmath/mpmath-1.4.1.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/mpmath/mpmath-1.4.1.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/mpmath/mpmath-1.4.1.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/mpmath/mpmath-1.4.1.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/mpmath-1.4.1.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "mpmath-1.4.1.tar.gz",
+    "sha256": "efd6d1b75f09d69524a67609949812668b28e81ecbfe0ab449ced8c13e92642e"
+  },
+  {
+    "type": "file",
+    "url": "https://pallini.di.uniroma1.it/nauty2_9_3.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/nauty/nauty2.9.3.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/nauty/nauty2.9.3.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/nauty/nauty2.9.3.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/nauty2.9.3.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "nauty2.9.3.tar.gz",
+    "sha256": "9fc4edae04f88a0f5883985be3b39cf7f898fd6cc96e96b9ee25452743cc1b5b"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/n/nbclient/nbclient-0.10.4-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/nbclient/nbclient-0.10.4-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/nbclient/nbclient-0.10.4-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/nbclient/nbclient-0.10.4-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/nbclient-0.10.4-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "nbclient-0.10.4-py3-none-any.whl",
+    "sha256": "9162df5a7373d70d606527300a95a975a47c137776cd942e52d9c7e29ff83440"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/n/nbconvert/nbconvert-7.17.0-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/nbconvert/nbconvert-7.17.0-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/nbconvert/nbconvert-7.17.0-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/nbconvert/nbconvert-7.17.0-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/nbconvert-7.17.0-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "nbconvert-7.17.0-py3-none-any.whl",
+    "sha256": "4f99a63b337b9a23504347afdab24a11faa7d86b405e5c8f9881cd313336d518"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/n/nbformat/nbformat-5.10.4-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/nbformat/nbformat-5.10.4-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/nbformat/nbformat-5.10.4-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/nbformat/nbformat-5.10.4-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/nbformat-5.10.4-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "nbformat-5.10.4-py3-none-any.whl",
+    "sha256": "3b48d6c8fbca4b299bf3982ea7db1af21580e4fec269ad087b9e81588891200b"
+  },
+  {
+    "type": "file",
+    "url": "https://mirrors.dotsrc.org/gnu/ncurses/ncurses-6.6.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/ncurses/ncurses-6.6.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/ncurses/ncurses-6.6.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/ncurses/ncurses-6.6.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/ncurses-6.6.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "ncurses-6.6.tar.gz",
+    "sha256": "355b4cbbed880b0381a04c46617b7656e362585d52e9cf84a67e2009b749ff11"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/n/nest_asyncio/nest_asyncio-1.6.0-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/nest_asyncio/nest_asyncio-1.6.0-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/nest_asyncio/nest_asyncio-1.6.0-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/nest_asyncio/nest_asyncio-1.6.0-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/nest_asyncio-1.6.0-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "nest_asyncio-1.6.0-py3-none-any.whl",
+    "sha256": "87af6efd6b5e897c81050477ef65c62e2b2f35d51703cae01aff2905b1852e1c"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/n/networkx/networkx-3.6.1-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/networkx/networkx-3.6.1-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/networkx/networkx-3.6.1-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/networkx/networkx-3.6.1-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/networkx-3.6.1-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "networkx-3.6.1-py3-none-any.whl",
+    "sha256": "d47fbf302e7d9cbbb9e2555a0d267983d2aa476bac30e90dfbe5669bd57f3762"
+  },
+  {
+    "type": "file",
+    "url": "https://github.com/ninja-build/ninja/archive/refs/tags/v1.13.1.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/ninja_build/ninja_build-1.13.1.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/ninja_build/ninja_build-1.13.1.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/ninja_build/ninja_build-1.13.1.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/ninja_build-1.13.1.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "ninja_build-1.13.1.tar.gz",
+    "sha256": "f0055ad0369bf2e372955ba55128d000cfcc21777057806015b45e4accbebf23"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/n/notebook/notebook-7.5.5-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/notebook/notebook-7.5.5-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/notebook/notebook-7.5.5-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/notebook/notebook-7.5.5-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/notebook-7.5.5-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "notebook-7.5.5-py3-none-any.whl",
+    "sha256": "a7c14dbeefa6592e87f72290ca982e0c10f5bbf3786be2a600fda9da2764a2b8"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/n/notebook_shim/notebook_shim-0.2.4-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/notebook_shim/notebook_shim-0.2.4-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/notebook_shim/notebook_shim-0.2.4-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/notebook_shim/notebook_shim-0.2.4-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/notebook_shim-0.2.4-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "notebook_shim-0.2.4-py3-none-any.whl",
+    "sha256": "411a5be4e9dc882a074ccbcae671eda64cceb068767e9a3419096986560e1cef"
+  },
+  {
+    "type": "file",
+    "url": "https://github.com/libntl/ntl/archive/refs/tags/v11.6.0.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/ntl/ntl-11.6.0.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/ntl/ntl-11.6.0.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/ntl/ntl-11.6.0.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/ntl-11.6.0.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "ntl-11.6.0.tar.gz",
+    "sha256": "30e29eb21c5da6db031fc7dc5b1a6c728f226c7128e922421247157bc89ecd86"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/source/n/numpy/numpy-2.4.4.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/numpy/numpy-2.4.4.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/numpy/numpy-2.4.4.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/numpy/numpy-2.4.4.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/numpy-2.4.4.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "numpy-2.4.4.tar.gz",
+    "sha256": "2d390634c5182175533585cc89f3608a4682ccb173cc9bb940b2881c8d6f8fa0"
+  },
+  {
+    "type": "file",
+    "url": "https://github.com/xianyi/OpenBLAS/archive/v0.3.28.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/openblas/openblas-0.3.28.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/openblas/openblas-0.3.28.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/openblas/openblas-0.3.28.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/openblas-0.3.28.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "openblas-0.3.28.tar.gz",
+    "sha256": "f1003466ad074e9b0c8d421a204121100b0751c96fc6fcf3d1456bd12f8a00a1"
+  },
+  {
+    "type": "file",
+    "url": "https://www.openssl.org/source/openssl-3.5.5.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/openssl/openssl-3.5.5.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/openssl/openssl-3.5.5.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/openssl/openssl-3.5.5.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/openssl-3.5.5.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "openssl-3.5.5.tar.gz",
+    "sha256": "b28c91532a8b65a1f983b4c28b7488174e4a01008e29ce8e69bd789f28bc2a89"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/o/overrides/overrides-7.7.0-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/overrides/overrides-7.7.0-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/overrides/overrides-7.7.0-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/overrides/overrides-7.7.0-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/overrides-7.7.0-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "overrides-7.7.0-py3-none-any.whl",
+    "sha256": "c7ed9d062f78b8e4c1a7b70bd8796b35ead4d9f510227ef9c5dc7626c60d7e49"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/p/packaging/packaging-26.0-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/packaging/packaging-26.0-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/packaging/packaging-26.0-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/packaging/packaging-26.0-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/packaging-26.0-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "packaging-26.0-py3-none-any.whl",
+    "sha256": "b36f1fef9334a5588b4166f8bcd26a14e521f2b55e6b9de3aaa80d3ff7a37529"
+  },
+  {
+    "type": "file",
+    "url": "http://hep.itp.tuwien.ac.at/~kreuzer/CY/palp/palp-2.21.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/palp/palp-2.21.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/palp/palp-2.21.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/palp/palp-2.21.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/palp-2.21.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "palp-2.21.tar.gz",
+    "sha256": "7e4a7bf219998a844c0bcce0a176e49d0743cb4b505a0e195329bf2ec196ddd7"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/source/p/pandocfilters/pandocfilters-1.5.1.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/pandocfilters/pandocfilters-1.5.1.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/pandocfilters/pandocfilters-1.5.1.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/pandocfilters/pandocfilters-1.5.1.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/pandocfilters-1.5.1.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "pandocfilters-1.5.1.tar.gz",
+    "sha256": "002b4a555ee4ebc03f8b66307e287fa492e4a77b4ea14d3f934328297bb4939e"
+  },
+  {
+    "type": "file",
+    "url": "https://pari.math.u-bordeaux.fr/pub/pari/unix/pari-2.17.1.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/pari/pari-2.17.1.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/pari/pari-2.17.1.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/pari/pari-2.17.1.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/pari-2.17.1.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "pari-2.17.1.tar.gz",
+    "sha256": "67ba6f3071233725258541e4f174b5efbc64c65ae5115bade9edfc45f1fde5dc"
+  },
+  {
+    "type": "file",
+    "url": "https://mirrors.mit.edu/sage/spkg/upstream/pari_galdata/pari_galdata-20080411.tar.bz2",
+    "mirror-urls": [
+      "https://mirror.koddos.net/sagemath/spkg/upstream/pari_galdata/pari_galdata-20080411.tar.bz2",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/pari_galdata/pari_galdata-20080411.tar.bz2",
+      "https://github.com/sagemath/sage/releases/download/10.9/pari_galdata-20080411.tar.bz2"
+    ],
+    "dest": "upstream",
+    "dest-filename": "pari_galdata-20080411.tar.bz2",
+    "sha256": "3d3ce1cec77a523971f53c225b78ed8bdd23e2fbfce03742d93a65a8fe4021cf"
+  },
+  {
+    "type": "file",
+    "url": "https://mirrors.mit.edu/sage/spkg/upstream/pari_seadata_small/pari_seadata_small-20090618.tar.bz2",
+    "mirror-urls": [
+      "https://mirror.koddos.net/sagemath/spkg/upstream/pari_seadata_small/pari_seadata_small-20090618.tar.bz2",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/pari_seadata_small/pari_seadata_small-20090618.tar.bz2",
+      "https://github.com/sagemath/sage/releases/download/10.9/pari_seadata_small-20090618.tar.bz2"
+    ],
+    "dest": "upstream",
+    "dest-filename": "pari_seadata_small-20090618.tar.bz2",
+    "sha256": "1992496212a965958ac36bb14c8e59d87086261c18d70aa4bc45ae4da464dcda"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py2.py3/p/parso/parso-0.8.6-py2.py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/parso/parso-0.8.6-py2.py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/parso/parso-0.8.6-py2.py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/parso/parso-0.8.6-py2.py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/parso-0.8.6-py2.py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "parso-0.8.6-py2.py3-none-any.whl",
+    "sha256": "2c549f800b70a5c4952197248825584cb00f033b29c692671d3bf08bf380baff"
+  },
+  {
+    "type": "file",
+    "url": "https://github.com/NixOS/patchelf/releases/download/0.13.1/patchelf-0.13.1.tar.bz2",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/patchelf/patchelf-0.13.1.tar.bz2",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/patchelf/patchelf-0.13.1.tar.bz2",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/patchelf/patchelf-0.13.1.tar.bz2",
+      "https://github.com/sagemath/sage/releases/download/10.9/patchelf-0.13.1.tar.bz2"
+    ],
+    "dest": "upstream",
+    "dest-filename": "patchelf-0.13.1.tar.bz2",
+    "sha256": "39e8aeccd7495d54df094d2b4a7c08010ff7777036faaf24f28e07777d1598e2"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/p/pathspec/pathspec-1.0.4-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/pathspec/pathspec-1.0.4-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/pathspec/pathspec-1.0.4-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/pathspec/pathspec-1.0.4-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/pathspec-1.0.4-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "pathspec-1.0.4-py3-none-any.whl",
+    "sha256": "fb6ae2fd4e7c921a165808a552060e722767cfa526f99ca5156ed2ce45a5c723"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/source/p/pexpect/pexpect-4.9.0.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/pexpect/pexpect-4.9.0.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/pexpect/pexpect-4.9.0.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/pexpect/pexpect-4.9.0.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/pexpect-4.9.0.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "pexpect-4.9.0.tar.gz",
+    "sha256": "ee7d41123f3c9911050ea2c2dac107568dc43b2d3b0c7557a33212c398ead30f"
+  },
+  {
+    "type": "file",
+    "url": "https://mirrors.mit.edu/sage/spkg/upstream/pickleshare/pickleshare-0.7.5.tar.gz",
+    "mirror-urls": [
+      "https://mirror.koddos.net/sagemath/spkg/upstream/pickleshare/pickleshare-0.7.5.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/pickleshare/pickleshare-0.7.5.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/pickleshare-0.7.5.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "pickleshare-0.7.5.tar.gz",
+    "sha256": "87683d47965c1da65cdacaf31c8441d12b8044cdec9aca500cd78fc2c683afca"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/source/p/pillow/pillow-12.1.1.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/pillow/pillow-12.1.1.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/pillow/pillow-12.1.1.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/pillow/pillow-12.1.1.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/pillow-12.1.1.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "pillow-12.1.1.tar.gz",
+    "sha256": "9ad8fa5937ab05218e2b6a4cff30295ad35afd2f83ac592e68c0d871bb0fdbc4"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/p/pip/pip-26.0.1-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/pip/pip-26.0.1-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/pip/pip-26.0.1-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/pip/pip-26.0.1-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/pip-26.0.1-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "pip-26.0.1-py3-none-any.whl",
+    "sha256": "bdb1b08f4274833d62c1aa29e20907365a2ceb950410df15fc9521bad440122b"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/p/pkgconfig/pkgconfig-1.6.0-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/pkgconfig/pkgconfig-1.6.0-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/pkgconfig/pkgconfig-1.6.0-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/pkgconfig/pkgconfig-1.6.0-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/pkgconfig-1.6.0-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "pkgconfig-1.6.0-py3-none-any.whl",
+    "sha256": "98e71754855e9563838d952a160eb577edabb57782e49853edb5381927e6bea1"
+  },
+  {
+    "type": "file",
+    "url": "https://github.com/graph-algorithms/edge-addition-planarity-suite/releases/download/Version_4.0.0.0/planarity-4.0.0.0.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/planarity/planarity-4.0.0.0.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/planarity/planarity-4.0.0.0.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/planarity/planarity-4.0.0.0.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/planarity-4.0.0.0.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "planarity-4.0.0.0.tar.gz",
+    "sha256": "df3c86c32fd37b801079aea7de67675efdef12ada557cbcaae821e81b8db438d"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/p/platformdirs/platformdirs-4.9.4-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/platformdirs/platformdirs-4.9.4-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/platformdirs/platformdirs-4.9.4-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/platformdirs/platformdirs-4.9.4-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/platformdirs-4.9.4-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "platformdirs-4.9.4-py3-none-any.whl",
+    "sha256": "68a9a4619a666ea6439f2ff250c12a853cd1cbd5158d258bd824a7df6be2f868"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/p/pluggy/pluggy-1.6.0-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/pluggy/pluggy-1.6.0-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/pluggy/pluggy-1.6.0-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/pluggy/pluggy-1.6.0-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/pluggy-1.6.0-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "pluggy-1.6.0-py3-none-any.whl",
+    "sha256": "e920276dd6813095e9377c0bc5566d94c932c33b27a3e3945d8389c374dd4746"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/source/p/ply/ply-3.11.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/ply/ply-3.11.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/ply/ply-3.11.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/ply/ply-3.11.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/ply-3.11.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "ply-3.11.tar.gz",
+    "sha256": "00c7c1aaa88358b9c765b6d3000c6eec0ba42abca5351b095321aef446081da3"
+  },
+  {
+    "type": "file",
+    "url": "https://mirrors.mit.edu/sage/spkg/upstream/polytopes_db/polytopes_db-20170220.tar.bz2",
+    "mirror-urls": [
+      "https://mirror.koddos.net/sagemath/spkg/upstream/polytopes_db/polytopes_db-20170220.tar.bz2",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/polytopes_db/polytopes_db-20170220.tar.bz2",
+      "https://github.com/sagemath/sage/releases/download/10.9/polytopes_db-20170220.tar.bz2"
+    ],
+    "dest": "upstream",
+    "dest-filename": "polytopes_db-20170220.tar.bz2",
+    "sha256": "cb788bdfca6e00864ec0bfa67932a68ae68bfeb9c527a91be90ad218026a0ce0"
+  },
+  {
+    "type": "file",
+    "url": "https://mirrors.mit.edu/sage/spkg/upstream/ppl/ppl-1.2.tar.bz2",
+    "mirror-urls": [
+      "https://mirror.koddos.net/sagemath/spkg/upstream/ppl/ppl-1.2.tar.bz2",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/ppl/ppl-1.2.tar.bz2",
+      "https://github.com/sagemath/sage/releases/download/10.9/ppl-1.2.tar.bz2"
+    ],
+    "dest": "upstream",
+    "dest-filename": "ppl-1.2.tar.bz2",
+    "sha256": "2d470b0c262904f190a19eac57fb5c2387b1bfc3510de25a08f3c958df62fdf1"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/source/p/pplpy/pplpy-0.9.0.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/pplpy/pplpy-0.9.0.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/pplpy/pplpy-0.9.0.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/pplpy/pplpy-0.9.0.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/pplpy-0.9.0.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "pplpy-0.9.0.tar.gz",
+    "sha256": "8289c50d680ce3f9eacac666cb4cdbbd8a711959e7cc7cf06f7fdb4035d0cc5d"
+  },
+  {
+    "type": "file",
+    "url": "https://github.com/kimwalisch/primecount/archive/refs/tags/v8.0.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/primecount/primecount-8.0.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/primecount/primecount-8.0.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/primecount/primecount-8.0.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/primecount-8.0.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "primecount-8.0.tar.gz",
+    "sha256": "0265081f45fc938a892a1fd975edb4ff2c097359fc2bfeb739be3d7a759cd36c"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/source/p/primecountpy/primecountpy-0.2.1.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/primecountpy/primecountpy-0.2.1.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/primecountpy/primecountpy-0.2.1.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/primecountpy/primecountpy-0.2.1.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/primecountpy-0.2.1.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "primecountpy-0.2.1.tar.gz",
+    "sha256": "888706ab65cc089fb983de4639360dddc728baa4d9877a7ad8b116f645650b39"
+  },
+  {
+    "type": "file",
+    "url": "https://github.com/kimwalisch/primesieve/archive/refs/tags/v12.11.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/primesieve/primesieve-12.11.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/primesieve/primesieve-12.11.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/primesieve/primesieve-12.11.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/primesieve-12.11.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "primesieve-12.11.tar.gz",
+    "sha256": "a4f15a055a60fcc5b2198335ca39f3e78cf9eade4b2fe258fe16b3bf1ba4abbb"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/source/p/prometheus-client/prometheus_client-0.24.1.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/prometheus_client/prometheus_client-0.24.1.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/prometheus_client/prometheus_client-0.24.1.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/prometheus_client/prometheus_client-0.24.1.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/prometheus_client-0.24.1.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "prometheus_client-0.24.1.tar.gz",
+    "sha256": "7e0ced7fbbd40f7b84962d5d2ab6f17ef88a72504dcf7c0b40737b43b2a461f9"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/source/p/prompt_toolkit/prompt_toolkit-3.0.52.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/prompt_toolkit/prompt_toolkit-3.0.52.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/prompt_toolkit/prompt_toolkit-3.0.52.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/prompt_toolkit/prompt_toolkit-3.0.52.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/prompt_toolkit-3.0.52.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "prompt_toolkit-3.0.52.tar.gz",
+    "sha256": "28cde192929c8e7321de85de1ddbe736f1375148b02f2e17edd840042b1be855"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/source/p/psutil/psutil-7.2.2.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/psutil/psutil-7.2.2.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/psutil/psutil-7.2.2.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/psutil/psutil-7.2.2.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/psutil-7.2.2.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "psutil-7.2.2.tar.gz",
+    "sha256": "0746f5f8d406af344fd547f1c8daa5f5c33dbc293bb8d6a16d80b4bb88f59372"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/source/p/ptyprocess/ptyprocess-0.7.0.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/ptyprocess/ptyprocess-0.7.0.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/ptyprocess/ptyprocess-0.7.0.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/ptyprocess/ptyprocess-0.7.0.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/ptyprocess-0.7.0.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "ptyprocess-0.7.0.tar.gz",
+    "sha256": "5c5d0a3b48ceee0b48485e0c26037c0acd7d29765ca3fbb5cb3831d347423220"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/p/pure_eval/pure_eval-0.2.3-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/pure_eval/pure_eval-0.2.3-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/pure_eval/pure_eval-0.2.3-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/pure_eval/pure_eval-0.2.3-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/pure_eval-0.2.3-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "pure_eval-0.2.3-py3-none-any.whl",
+    "sha256": "1db8e35b67b3d218d818ae653e27f06c3aa420901fa7b081ca98cbedc874e0d0"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py2.py3/p/py/py-1.11.0-py2.py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/py/py-1.11.0-py2.py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/py/py-1.11.0-py2.py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/py/py-1.11.0-py2.py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/py-1.11.0-py2.py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "py-1.11.0-py2.py3-none-any.whl",
+    "sha256": "607c53218732647dff4acdfcd50cb62615cedf612e72d1724fb1a0cc6405b378"
+  },
+  {
+    "type": "file",
+    "url": "https://pypi.io/packages/py3/p/pybind11/pybind11-2.13.6-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/pybind11/pybind11-2.13.6-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/pybind11/pybind11-2.13.6-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/pybind11/pybind11-2.13.6-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/pybind11-2.13.6-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "pybind11-2.13.6-py3-none-any.whl",
+    "sha256": "237c41e29157b962835d356b370ededd57594a26d5894a795960f0047cb5caf5"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/p/pycparser/pycparser-3.0-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/pycparser/pycparser-3.0-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/pycparser/pycparser-3.0-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/pycparser/pycparser-3.0-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/pycparser-3.0-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "pycparser-3.0-py3-none-any.whl",
+    "sha256": "b727414169a36b7d524c1c3e31839a521725078d7b2ff038656844266160a992"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/p/pygments/pygments-2.20.0-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/pygments/pygments-2.20.0-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/pygments/pygments-2.20.0-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/pygments/pygments-2.20.0-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/pygments-2.20.0-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "pygments-2.20.0-py3-none-any.whl",
+    "sha256": "81a9e26dd42fd28a23a2d169d86d7ac03b46e2f8b59ed4698fb4785f946d0176"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/p/pyparsing/pyparsing-3.3.2-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/pyparsing/pyparsing-3.3.2-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/pyparsing/pyparsing-3.3.2-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/pyparsing/pyparsing-3.3.2-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/pyparsing-3.3.2-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "pyparsing-3.3.2-py3-none-any.whl",
+    "sha256": "850ba148bd908d7e2411587e247a1e4f0327839c40e2e5e6d05a007ecc69911d"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/p/pyproject_api/pyproject_api-1.10.0-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/pyproject_api/pyproject_api-1.10.0-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/pyproject_api/pyproject_api-1.10.0-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/pyproject_api/pyproject_api-1.10.0-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/pyproject_api-1.10.0-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "pyproject_api-1.10.0-py3-none-any.whl",
+    "sha256": "8757c41a79c0f4ab71b99abed52b97ecf66bd20b04fa59da43b5840bac105a09"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/p/pyproject_hooks/pyproject_hooks-1.2.0-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/pyproject_hooks/pyproject_hooks-1.2.0-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/pyproject_hooks/pyproject_hooks-1.2.0-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/pyproject_hooks/pyproject_hooks-1.2.0-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/pyproject_hooks-1.2.0-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "pyproject_hooks-1.2.0-py3-none-any.whl",
+    "sha256": "9e5c6bfa8dcc30091c74b0cf803c81fdd29d94f01992a7707bc97babb1141913"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/p/pyproject_metadata/pyproject_metadata-0.11.0-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/pyproject_metadata/pyproject_metadata-0.11.0-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/pyproject_metadata/pyproject_metadata-0.11.0-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/pyproject_metadata/pyproject_metadata-0.11.0-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/pyproject_metadata-0.11.0-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "pyproject_metadata-0.11.0-py3-none-any.whl",
+    "sha256": "85bbecca8694e2c00f63b492c96921d6c228454057c88e7c352b2077fcaa4096"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/p/pytest/pytest-9.0.2-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/pytest/pytest-9.0.2-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/pytest/pytest-9.0.2-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/pytest/pytest-9.0.2-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/pytest-9.0.2-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "pytest-9.0.2-py3-none-any.whl",
+    "sha256": "711ffd45bf766d5264d487b917733b453d917afd2b0ad65223959f59089f875b"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/p/pytest_mock/pytest_mock-3.15.1-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/pytest_mock/pytest_mock-3.15.1-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/pytest_mock/pytest_mock-3.15.1-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/pytest_mock/pytest_mock-3.15.1-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/pytest_mock-3.15.1-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "pytest_mock-3.15.1-py3-none-any.whl",
+    "sha256": "0a25e2eb88fe5168d535041d09a4529a188176ae608a6d249ee65abc0949630d"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/p/pytest_xdist/pytest_xdist-3.8.0-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/pytest_xdist/pytest_xdist-3.8.0-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/pytest_xdist/pytest_xdist-3.8.0-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/pytest_xdist/pytest_xdist-3.8.0-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/pytest_xdist-3.8.0-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "pytest_xdist-3.8.0-py3-none-any.whl",
+    "sha256": "202ca578cfeb7370784a8c33d6d05bc6e13b4f25b5053c30a152269fd10f0b88"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/b/build/build-1.4.2-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/python_build/build-1.4.2-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/python_build/build-1.4.2-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/python_build/build-1.4.2-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/build-1.4.2-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "build-1.4.2-py3-none-any.whl",
+    "sha256": "7a4d8651ea877cb2a89458b1b198f2e69f536c95e89129dbf5d448045d60db88"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/p/python_discovery/python_discovery-1.2.1-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/python_discovery/python_discovery-1.2.1-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/python_discovery/python_discovery-1.2.1-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/python_discovery/python_discovery-1.2.1-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/python_discovery-1.2.1-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "python_discovery-1.2.1-py3-none-any.whl",
+    "sha256": "b6a957b24c1cd79252484d3566d1b49527581d46e789aaf43181005e56201502"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/p/python_json_logger/python_json_logger-4.1.0-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/python_json_logger/python_json_logger-4.1.0-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/python_json_logger/python_json_logger-4.1.0-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/python_json_logger/python_json_logger-4.1.0-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/python_json_logger-4.1.0-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "python_json_logger-4.1.0-py3-none-any.whl",
+    "sha256": "132994765cf75bf44554be9aa49b06ef2345d23661a96720262716438141b6b2"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/p/pythran/pythran-0.18.1-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/pythran/pythran-0.18.1-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/pythran/pythran-0.18.1-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/pythran/pythran-0.18.1-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/pythran-0.18.1-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "pythran-0.18.1-py3-none-any.whl",
+    "sha256": "e1d811a5843d1881f8adcc3944fe3b84c7317ebf4530617829c19c9836f18b49"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/source/p/pytz/pytz-2026.1.post1.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/pytz/pytz-2026.1.post1.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/pytz/pytz-2026.1.post1.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/pytz/pytz-2026.1.post1.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/pytz-2026.1.post1.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "pytz-2026.1.post1.tar.gz",
+    "sha256": "3378dde6a0c3d26719182142c56e60c7f9af7e968076f31aae569d72a0358ee1"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/source/p/pytz_deprecation_shim/pytz_deprecation_shim-0.1.0.post0.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/pytz_deprecation_shim/pytz_deprecation_shim-0.1.0.post0.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/pytz_deprecation_shim/pytz_deprecation_shim-0.1.0.post0.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/pytz_deprecation_shim/pytz_deprecation_shim-0.1.0.post0.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/pytz_deprecation_shim-0.1.0.post0.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "pytz_deprecation_shim-0.1.0.post0.tar.gz",
+    "sha256": "af097bae1b616dde5c5744441e2ddc69e74dfdcb0c263129610d85b87445a59d"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/source/p/pyyaml/pyyaml-6.0.3.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/pyyaml/pyyaml-6.0.3.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/pyyaml/pyyaml-6.0.3.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/pyyaml/pyyaml-6.0.3.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/pyyaml-6.0.3.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "pyyaml-6.0.3.tar.gz",
+    "sha256": "d76623373421df22fb4cf8817020cbb7ef15c725b9d5e45f17e189bfc384190f"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/source/p/pyzmq/pyzmq-27.1.0.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/pyzmq/pyzmq-27.1.0.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/pyzmq/pyzmq-27.1.0.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/pyzmq/pyzmq-27.1.0.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/pyzmq-27.1.0.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "pyzmq-27.1.0.tar.gz",
+    "sha256": "ac0765e3d44455adb6ddbf4417dcce460fc40a05978c08efdf2948072f6db540"
+  },
+  {
+    "type": "file",
+    "url": "http://www.qhull.org/download/qhull-2020-src-8.0.2.tgz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/qhull/qhull-2020-src-8.0.2.tgz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/qhull/qhull-2020-src-8.0.2.tgz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/qhull/qhull-2020-src-8.0.2.tgz",
+      "https://github.com/sagemath/sage/releases/download/10.9/qhull-2020-src-8.0.2.tgz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "qhull-2020-src-8.0.2.tgz",
+    "sha256": "b5c2d7eb833278881b952c8a52d20179eab87766b00b865000469a45c1838b7e"
+  },
+  {
+    "type": "file",
+    "url": "https://ftpmirror.gnu.org/gnu/readline/readline-8.3.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/readline/readline-8.3.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/readline/readline-8.3.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/readline/readline-8.3.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/readline-8.3.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "readline-8.3.tar.gz",
+    "sha256": "fe5383204467828cd495ee8d1d3c037a7eba1389c22bc6a041f627976f9061cc"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/r/referencing/referencing-0.37.0-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/referencing/referencing-0.37.0-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/referencing/referencing-0.37.0-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/referencing/referencing-0.37.0-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/referencing-0.37.0-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "referencing-0.37.0-py3-none-any.whl",
+    "sha256": "381329a9f99628c9069361716891d34ad94af76e461dcb0335825aecc7692231"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/r/requests/requests-2.33.0-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/requests/requests-2.33.0-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/requests/requests-2.33.0-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/requests/requests-2.33.0-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/requests-2.33.0-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "requests-2.33.0-py3-none-any.whl",
+    "sha256": "3324635456fa185245e24865e810cecec7b4caf933d7eb133dcde67d48cee69b"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py2.py3/r/rfc3339_validator/rfc3339_validator-0.1.4-py2.py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/rfc3339_validator/rfc3339_validator-0.1.4-py2.py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/rfc3339_validator/rfc3339_validator-0.1.4-py2.py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/rfc3339_validator/rfc3339_validator-0.1.4-py2.py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/rfc3339_validator-0.1.4-py2.py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "rfc3339_validator-0.1.4-py2.py3-none-any.whl",
+    "sha256": "24f6ec1eda14ef823da9e36ec7113124b39c04d50a4d3d3a3c2859577e7791fa"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py2.py3/r/rfc3986_validator/rfc3986_validator-0.1.1-py2.py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/rfc3986_validator/rfc3986_validator-0.1.1-py2.py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/rfc3986_validator/rfc3986_validator-0.1.1-py2.py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/rfc3986_validator/rfc3986_validator-0.1.1-py2.py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/rfc3986_validator-0.1.1-py2.py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "rfc3986_validator-0.1.1-py2.py3-none-any.whl",
+    "sha256": "2f235c432ef459970b4306369336b9d5dbdda31b510ca1e327636e01f528bfa9"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/r/roman_numerals/roman_numerals-4.1.0-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/roman_numerals/roman_numerals-4.1.0-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/roman_numerals/roman_numerals-4.1.0-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/roman_numerals/roman_numerals-4.1.0-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/roman_numerals-4.1.0-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "roman_numerals-4.1.0-py3-none-any.whl",
+    "sha256": "647ba99caddc2cc1e55a51e4360689115551bf4476d90e8162cf8c345fe233c7"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/b7/de/f7192e12b21b9e9a68a6d0f249b4af3fdcdff8418be0767a627564afa1f1/rpds_py-0.30.0-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/rpds_py/rpds_py-0.30.0-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/rpds_py/rpds_py-0.30.0-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/rpds_py/rpds_py-0.30.0-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/rpds_py-0.30.0-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "rpds_py-0.30.0-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "sha256": "9027da1ce107104c50c81383cae773ef5c24d296dd11c99e2629dbd7967a20c6"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/source/r/rpy2/rpy2-3.6.7.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/rpy2/rpy2-3.6.7.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/rpy2/rpy2-3.6.7.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/rpy2/rpy2-3.6.7.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/rpy2-3.6.7.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "rpy2-3.6.7.tar.gz",
+    "sha256": "f1fb4649ce7d14e935133088dec97cda27eb37ce7cc710385f81dca556fe8c9f"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/source/r/rpy2_rinterface/rpy2_rinterface-3.6.6.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/rpy2_rinterface/rpy2_rinterface-3.6.6.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/rpy2_rinterface/rpy2_rinterface-3.6.6.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/rpy2_rinterface/rpy2_rinterface-3.6.6.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/rpy2_rinterface-3.6.6.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "rpy2_rinterface-3.6.6.tar.gz",
+    "sha256": "a9cc1341ce5cb4df1dc67c40dc3b2ce0caface7215bd4262fe0ed011958a3369"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/r/rpy2_robjects/rpy2_robjects-3.6.5-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/rpy2_robjects/rpy2_robjects-3.6.5-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/rpy2_robjects/rpy2_robjects-3.6.5-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/rpy2_robjects/rpy2_robjects-3.6.5-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/rpy2_robjects-3.6.5-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "rpy2_robjects-3.6.5-py3-none-any.whl",
+    "sha256": "4c430e842a36a2011884910c28e4a7ddf72256e3101bcfd50cb0ec961e66bd7b"
+  },
+  {
+    "type": "file",
+    "url": "https://sourceforge.net/projects/rankwidth/files/rw-0.9.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/rw/rw-0.9.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/rw/rw-0.9.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/rw/rw-0.9.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/rw-0.9.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "rw-0.9.tar.gz",
+    "sha256": "c1e03506fe25cdfcb428c051fc56b2d2affb5b06fba3f2ce756631466befb441"
+  },
+  {
+    "type": "file",
+    "url": "https://mirrors.mit.edu/sage/spkg/upstream/sagenb_export/sagenb_export-3.3.tar.gz",
+    "mirror-urls": [
+      "https://mirror.koddos.net/sagemath/spkg/upstream/sagenb_export/sagenb_export-3.3.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/sagenb_export/sagenb_export-3.3.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/sagenb_export-3.3.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "sagenb_export-3.3.tar.gz",
+    "sha256": "b642321ccd94da4d04afa12f33b6cea7c8db289f3283c6e39b3a50131780bb5a"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/source/s/sagetex/sagetex-3.6.1.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/sagetex/sagetex-3.6.1.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/sagetex/sagetex-3.6.1.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/sagetex/sagetex-3.6.1.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/sagetex-3.6.1.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "sagetex-3.6.1.tar.gz",
+    "sha256": "03162ec62cb86da13a747f982241af3e4f4cdd4d29fcba8fbb6c6982a9e906d9"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/s/scikit_build_core/scikit_build_core-0.12.2-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/scikit_build_core/scikit_build_core-0.12.2-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/scikit_build_core/scikit_build_core-0.12.2-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/scikit_build_core/scikit_build_core-0.12.2-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/scikit_build_core-0.12.2-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "scikit_build_core-0.12.2-py3-none-any.whl",
+    "sha256": "6ea4730da400f9a998ec3287bd3ebc1d751fe45ad0a93451bead8618adbc02b1"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/source/s/scipy/scipy-1.17.1.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/scipy/scipy-1.17.1.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/scipy/scipy-1.17.1.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/scipy/scipy-1.17.1.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/scipy-1.17.1.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "scipy-1.17.1.tar.gz",
+    "sha256": "95d8e012d8cb8816c226aef832200b1d45109ed4464303e997c5b13122b297c0"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/s/send2trash/send2trash-2.1.0-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/send2trash/send2trash-2.1.0-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/send2trash/send2trash-2.1.0-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/send2trash/send2trash-2.1.0-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/send2trash-2.1.0-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "send2trash-2.1.0-py3-none-any.whl",
+    "sha256": "0da2f112e6d6bb22de6aa6daa7e144831a4febf2a87261451c4ad849fe9a873c"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/s/setuptools/setuptools-82.0.1-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/setuptools/setuptools-82.0.1-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/setuptools/setuptools-82.0.1-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/setuptools/setuptools-82.0.1-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/setuptools-82.0.1-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "setuptools-82.0.1-py3-none-any.whl",
+    "sha256": "a59e362652f08dcd477c78bb6e7bd9d80a7995bc73ce773050228a348ce2e5bb"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/s/setuptools_scm/setuptools_scm-10.0.5-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/setuptools_scm/setuptools_scm-10.0.5-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/setuptools_scm/setuptools_scm-10.0.5-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/setuptools_scm/setuptools_scm-10.0.5-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/setuptools_scm-10.0.5-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "setuptools_scm-10.0.5-py3-none-any.whl",
+    "sha256": "f611037d8aae618221503b8fa89319f073438252ae3420e01c9ceec249131a0a"
+  },
+  {
+    "type": "file",
+    "url": "ftp://jim.mathematik.uni-kl.de/pub/Math/Singular/SOURCES/4-4-1/singular-4.4.1.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/singular/singular-4.4.1.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/singular/singular-4.4.1.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/singular/singular-4.4.1.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/singular-4.4.1.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "singular-4.4.1.tar.gz",
+    "sha256": "6a4fbaaed05b89c35bff3b1c5e124344a088097f81affe129c9ae619b282b49b"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py2.py3/s/six/six-1.17.0-py2.py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/six/six-1.17.0-py2.py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/six/six-1.17.0-py2.py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/six/six-1.17.0-py2.py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/six-1.17.0-py2.py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "six-1.17.0-py2.py3-none-any.whl",
+    "sha256": "4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/s/sniffio/sniffio-1.3.1-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/sniffio/sniffio-1.3.1-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/sniffio/sniffio-1.3.1-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/sniffio/sniffio-1.3.1-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/sniffio-1.3.1-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "sniffio-1.3.1-py3-none-any.whl",
+    "sha256": "2f6da418d1f1e0fddd844478f41680e794e6051915791a034ff65e5f100525a2"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/source/s/snowballstemmer/snowballstemmer-3.0.1.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/snowballstemmer/snowballstemmer-3.0.1.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/snowballstemmer/snowballstemmer-3.0.1.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/snowballstemmer/snowballstemmer-3.0.1.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/snowballstemmer-3.0.1.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "snowballstemmer-3.0.1.tar.gz",
+    "sha256": "6d5eeeec8e9f84d4d56b847692bacf79bc2c8e90c7f80ca4444ff8b6f2e52895"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py2.py3/s/sortedcontainers/sortedcontainers-2.4.0-py2.py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/sortedcontainers/sortedcontainers-2.4.0-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/sortedcontainers/sortedcontainers-2.4.0-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/sortedcontainers/sortedcontainers-2.4.0-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/sortedcontainers-2.4.0-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "sortedcontainers-2.4.0-py3-none-any.whl",
+    "sha256": "a163dcaede0f1c021485e957a39245190e74249897e2ae4b2aa38595db237ee0"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/s/soupsieve/soupsieve-2.8.3-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/soupsieve/soupsieve-2.8.3-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/soupsieve/soupsieve-2.8.3-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/soupsieve/soupsieve-2.8.3-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/soupsieve-2.8.3-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "soupsieve-2.8.3-py3-none-any.whl",
+    "sha256": "ed64f2ba4eebeab06cc4962affce381647455978ffc1e36bb79a545b91f45a95"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/s/sphinx/sphinx-9.1.0-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/sphinx/sphinx-9.1.0-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/sphinx/sphinx-9.1.0-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/sphinx/sphinx-9.1.0-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/sphinx-9.1.0-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "sphinx-9.1.0-py3-none-any.whl",
+    "sha256": "c84fdd4e782504495fe4f2c0b3413d6c2bf388589bb352d439b2a3bb99991978"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/s/sphinx_basic_ng/sphinx_basic_ng-1.0.0b2-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/sphinx_basic_ng/sphinx_basic_ng-1.0.0b2-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/sphinx_basic_ng/sphinx_basic_ng-1.0.0b2-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/sphinx_basic_ng/sphinx_basic_ng-1.0.0b2-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/sphinx_basic_ng-1.0.0b2-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "sphinx_basic_ng-1.0.0b2-py3-none-any.whl",
+    "sha256": "eb09aedbabfb650607e9b4b68c9d240b90b1e1be221d6ad71d61c52e29f7932b"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/s/sphinx_copybutton/sphinx_copybutton-0.5.2-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/sphinx_copybutton/sphinx_copybutton-0.5.2-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/sphinx_copybutton/sphinx_copybutton-0.5.2-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/sphinx_copybutton/sphinx_copybutton-0.5.2-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/sphinx_copybutton-0.5.2-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "sphinx_copybutton-0.5.2-py3-none-any.whl",
+    "sha256": "fb543fd386d917746c9a2c50360c7905b605726b9355cd26e9974857afeae06e"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/s/sphinx_inline_tabs/sphinx_inline_tabs-2025.12.21.14-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/sphinx_inline_tabs/sphinx_inline_tabs-2025.12.21.14-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/sphinx_inline_tabs/sphinx_inline_tabs-2025.12.21.14-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/sphinx_inline_tabs/sphinx_inline_tabs-2025.12.21.14-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/sphinx_inline_tabs-2025.12.21.14-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "sphinx_inline_tabs-2025.12.21.14-py3-none-any.whl",
+    "sha256": "e685c782b58d4e01490bcc4e2367cf7135ec28e7283a05e89095394e4ca6e81a"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/s/sphinxcontrib_applehelp/sphinxcontrib_applehelp-2.0.0-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/sphinxcontrib_applehelp/sphinxcontrib_applehelp-2.0.0-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/sphinxcontrib_applehelp/sphinxcontrib_applehelp-2.0.0-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/sphinxcontrib_applehelp/sphinxcontrib_applehelp-2.0.0-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/sphinxcontrib_applehelp-2.0.0-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "sphinxcontrib_applehelp-2.0.0-py3-none-any.whl",
+    "sha256": "4cd3f0ec4ac5dd9c17ec65e9ab272c9b867ea77425228e68ecf08d6b28ddbdb5"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/s/sphinxcontrib_devhelp/sphinxcontrib_devhelp-2.0.0-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/sphinxcontrib_devhelp/sphinxcontrib_devhelp-2.0.0-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/sphinxcontrib_devhelp/sphinxcontrib_devhelp-2.0.0-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/sphinxcontrib_devhelp/sphinxcontrib_devhelp-2.0.0-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/sphinxcontrib_devhelp-2.0.0-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "sphinxcontrib_devhelp-2.0.0-py3-none-any.whl",
+    "sha256": "aefb8b83854e4b0998877524d1029fd3e6879210422ee3780459e28a1f03a8a2"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/s/sphinxcontrib_htmlhelp/sphinxcontrib_htmlhelp-2.1.0-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/sphinxcontrib_htmlhelp/sphinxcontrib_htmlhelp-2.1.0-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/sphinxcontrib_htmlhelp/sphinxcontrib_htmlhelp-2.1.0-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/sphinxcontrib_htmlhelp/sphinxcontrib_htmlhelp-2.1.0-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/sphinxcontrib_htmlhelp-2.1.0-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "sphinxcontrib_htmlhelp-2.1.0-py3-none-any.whl",
+    "sha256": "166759820b47002d22914d64a075ce08f4c46818e17cfc9470a9786b759b19f8"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py2.py3/s/sphinxcontrib_jsmath/sphinxcontrib_jsmath-1.0.1-py2.py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/sphinxcontrib_jsmath/sphinxcontrib_jsmath-1.0.1-py2.py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/sphinxcontrib_jsmath/sphinxcontrib_jsmath-1.0.1-py2.py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/sphinxcontrib_jsmath/sphinxcontrib_jsmath-1.0.1-py2.py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/sphinxcontrib_jsmath-1.0.1-py2.py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "sphinxcontrib_jsmath-1.0.1-py2.py3-none-any.whl",
+    "sha256": "2ec2eaebfb78f3f2078e73666b1415417a116cc848b72e5172e596c871103178"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/s/sphinxcontrib_qthelp/sphinxcontrib_qthelp-2.0.0-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/sphinxcontrib_qthelp/sphinxcontrib_qthelp-2.0.0-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/sphinxcontrib_qthelp/sphinxcontrib_qthelp-2.0.0-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/sphinxcontrib_qthelp/sphinxcontrib_qthelp-2.0.0-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/sphinxcontrib_qthelp-2.0.0-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "sphinxcontrib_qthelp-2.0.0-py3-none-any.whl",
+    "sha256": "b18a828cdba941ccd6ee8445dbe72ffa3ef8cbe7505d8cd1fa0d42d3f2d5f3eb"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/s/sphinxcontrib_serializinghtml/sphinxcontrib_serializinghtml-2.0.0-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/sphinxcontrib_serializinghtml/sphinxcontrib_serializinghtml-2.0.0-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/sphinxcontrib_serializinghtml/sphinxcontrib_serializinghtml-2.0.0-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/sphinxcontrib_serializinghtml/sphinxcontrib_serializinghtml-2.0.0-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/sphinxcontrib_serializinghtml-2.0.0-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "sphinxcontrib_serializinghtml-2.0.0-py3-none-any.whl",
+    "sha256": "6e2cb0eef194e10c27ec0023bfeb25badbbb5868244cf5bc5bdc04e4464bf331"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/s/sphinxcontrib_websupport/sphinxcontrib_websupport-2.0.0-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/sphinxcontrib_websupport/sphinxcontrib_websupport-2.0.0-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/sphinxcontrib_websupport/sphinxcontrib_websupport-2.0.0-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/sphinxcontrib_websupport/sphinxcontrib_websupport-2.0.0-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/sphinxcontrib_websupport-2.0.0-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "sphinxcontrib_websupport-2.0.0-py3-none-any.whl",
+    "sha256": "365b4da67e03cc163dc4752ed44b3c4bc334172c8198102135a7eb7945111229"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/s/stack_data/stack_data-0.6.3-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/stack_data/stack_data-0.6.3-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/stack_data/stack_data-0.6.3-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/stack_data/stack_data-0.6.3-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/stack_data-0.6.3-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "stack_data-0.6.3-py3-none-any.whl",
+    "sha256": "d5558e0c25a4cb0853cddad3d77da9891a08cb85dd9f9f91b9f8cd66e511e695"
+  },
+  {
+    "type": "file",
+    "url": "https://github.com/DrTimothyAldenDavis/SuiteSparse/archive/refs/tags/v7.8.0.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/suitesparse/SuiteSparse-7.8.0.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/suitesparse/SuiteSparse-7.8.0.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/suitesparse/SuiteSparse-7.8.0.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/SuiteSparse-7.8.0.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "SuiteSparse-7.8.0.tar.gz",
+    "sha256": "8ea989f36be3646d0b0eecb06218698766ca06256c0de15a64350e993bf5c5f9"
+  },
+  {
+    "type": "file",
+    "url": "https://github.com/sagemath/sage-package/releases/download/tars/symmetrica-3.1.0.tar.xz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/symmetrica/symmetrica-3.1.0.tar.xz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/symmetrica/symmetrica-3.1.0.tar.xz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/symmetrica/symmetrica-3.1.0.tar.xz",
+      "https://github.com/sagemath/sage/releases/download/10.9/symmetrica-3.1.0.tar.xz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "symmetrica-3.1.0.tar.xz",
+    "sha256": "2efc4b1d047c6fe036453882a20e906ca2bedecae888356c7626447db2b10fd3"
+  },
+  {
+    "type": "file",
+    "url": "https://github.com/mkoeppe/sympow/releases/download/v2.023.6/sympow-v2.023.6.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/sympow/sympow-v2.023.6.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/sympow/sympow-v2.023.6.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/sympow/sympow-v2.023.6.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/sympow-v2.023.6.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "sympow-v2.023.6.tar.gz",
+    "sha256": "53631afa6c68dd008400681af0fe1d60ada36716215449f2a668853ed04455ac"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/s/sympy/sympy-1.14.0-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/sympy/sympy-1.14.0-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/sympy/sympy-1.14.0-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/sympy/sympy-1.14.0-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/sympy-1.14.0-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "sympy-1.14.0-py3-none-any.whl",
+    "sha256": "e091cc3e99d2141a0ba2847328f5479b05d94a6635cb96148ccb3f34671bd8f5"
+  },
+  {
+    "type": "file",
+    "url": "https://github.com/sagemath/sage-package/releases/download/tars/tachyon-0.99.5.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/tachyon/tachyon-0.99.5.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/tachyon/tachyon-0.99.5.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/tachyon/tachyon-0.99.5.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/tachyon-0.99.5.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "tachyon-0.99.5.tar.gz",
+    "sha256": "09203c102311149f5df5cc367409f96c725742666d19c24db5ba994d5a81a6f5"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/source/t/terminado/terminado-0.18.1.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/terminado/terminado-0.18.1.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/terminado/terminado-0.18.1.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/terminado/terminado-0.18.1.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/terminado-0.18.1.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "terminado-0.18.1.tar.gz",
+    "sha256": "de09f2c4b85de4765f7714688fff57d3e75bad1f909b589fde880460c753fd2e"
+  },
+  {
+    "type": "file",
+    "url": "https://github.com/sagemath/threejs-sage/archive/r122.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/threejs/threejs-sage-r122.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/threejs/threejs-sage-r122.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/threejs/threejs-sage-r122.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/threejs-sage-r122.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "threejs-sage-r122.tar.gz",
+    "sha256": "718767ab55876a3e957d1cfe89a322c6d9fa680fc737b9ca668aee6a3eac3bb8"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/source/t/tinycss2/tinycss2-1.5.1.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/tinycss2/tinycss2-1.5.1.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/tinycss2/tinycss2-1.5.1.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/tinycss2/tinycss2-1.5.1.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/tinycss2-1.5.1.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "tinycss2-1.5.1.tar.gz",
+    "sha256": "d339d2b616ba90ccce58da8495a78f46e55d4d25f9fd71dfd526f07e7d53f957"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/t/tomli_w/tomli_w-1.2.0-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/tomli_w/tomli_w-1.2.0-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/tomli_w/tomli_w-1.2.0-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/tomli_w/tomli_w-1.2.0-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/tomli_w-1.2.0-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "tomli_w-1.2.0-py3-none-any.whl",
+    "sha256": "188306098d013b691fcadc011abd66727d3c414c571bb01b1a174ba8c983cf90"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/source/t/tornado/tornado-6.5.5.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/tornado/tornado-6.5.5.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/tornado/tornado-6.5.5.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/tornado/tornado-6.5.5.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/tornado-6.5.5.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "tornado-6.5.5.tar.gz",
+    "sha256": "192b8f3ea91bd7f1f50c06955416ed76c6b72f96779b962f07f911b91e8d30e9"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/t/tox/tox-4.51.0-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/tox/tox-4.51.0-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/tox/tox-4.51.0-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/tox/tox-4.51.0-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/tox-4.51.0-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "tox-4.51.0-py3-none-any.whl",
+    "sha256": "df848c4d9864ec6333c6e2b427fdc182b9f1d840d2bed072997bd48104269182"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/t/traitlets/traitlets-5.14.3-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/traitlets/traitlets-5.14.3-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/traitlets/traitlets-5.14.3-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/traitlets/traitlets-5.14.3-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/traitlets-5.14.3-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "traitlets-5.14.3-py3-none-any.whl",
+    "sha256": "b74e89e397b1ed28cc831db7aea759ba6640cb3de13090ca145426688ff1ac4f"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/t/trove_classifiers/trove_classifiers-2026.1.14.14-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/trove_classifiers/trove_classifiers-2026.1.14.14-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/trove_classifiers/trove_classifiers-2026.1.14.14-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/trove_classifiers/trove_classifiers-2026.1.14.14-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/trove_classifiers-2026.1.14.14-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "trove_classifiers-2026.1.14.14-py3-none-any.whl",
+    "sha256": "1f9553927f18d0513d8e5ff80ab8980b8202ce37ecae0e3274ed2ef11880e74d"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/t/types_python_dateutil/types_python_dateutil-2.9.0.20260323-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/types_python_dateutil/types_python_dateutil-2.9.0.20260323-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/types_python_dateutil/types_python_dateutil-2.9.0.20260323-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/types_python_dateutil/types_python_dateutil-2.9.0.20260323-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/types_python_dateutil-2.9.0.20260323-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "types_python_dateutil-2.9.0.20260323-py3-none-any.whl",
+    "sha256": "a23a50a07f6eb87e729d4cb0c2eb511c81761eeb3f505db2c1413be94aae8335"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/t/typing_extensions/typing_extensions-4.15.0-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/typing_extensions/typing_extensions-4.15.0-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/typing_extensions/typing_extensions-4.15.0-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/typing_extensions/typing_extensions-4.15.0-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/typing_extensions-4.15.0-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "typing_extensions-4.15.0-py3-none-any.whl",
+    "sha256": "f0fa19c6845758ab08074a0cfa8b7aecb71c999ca73d62883bc25cc018c4e548"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py2.py3/t/tzdata/tzdata-2025.3-py2.py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/tzdata/tzdata-2025.3-py2.py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/tzdata/tzdata-2025.3-py2.py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/tzdata/tzdata-2025.3-py2.py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/tzdata-2025.3-py2.py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "tzdata-2025.3-py2.py3-none-any.whl",
+    "sha256": "06a47e5700f3081aab02b2e513160914ff0694bce9947d6b76ebd6bf57cfc5d1"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/source/t/tzlocal/tzlocal-5.3.1.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/tzlocal/tzlocal-5.3.1.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/tzlocal/tzlocal-5.3.1.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/tzlocal/tzlocal-5.3.1.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/tzlocal-5.3.1.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "tzlocal-5.3.1.tar.gz",
+    "sha256": "cceffc7edecefea1f595541dbd6e990cb1ea3d19bf01b2809f362a03dd7921fd"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/u/uri_template/uri_template-1.3.0-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/uri_template/uri_template-1.3.0-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/uri_template/uri_template-1.3.0-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/uri_template/uri_template-1.3.0-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/uri_template-1.3.0-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "uri_template-1.3.0-py3-none-any.whl",
+    "sha256": "a44a133ea12d44a0c0f06d7d42a52d71282e77e2f937d8abd5655b8d56fc1363"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/u/urllib3/urllib3-2.6.3-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/urllib3/urllib3-2.6.3-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/urllib3/urllib3-2.6.3-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/urllib3/urllib3-2.6.3-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/urllib3-2.6.3-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "urllib3-2.6.3-py3-none-any.whl",
+    "sha256": "bf272323e553dfb2e87d9bfd225ca7b0f467b919d7bbd355436d3fd37cb0acd4"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/v/vcs_versioning/vcs_versioning-1.1.1-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/vcs_versioning/vcs_versioning-1.1.1-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/vcs_versioning/vcs_versioning-1.1.1-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/vcs_versioning/vcs_versioning-1.1.1-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/vcs_versioning-1.1.1-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "vcs_versioning-1.1.1-py3-none-any.whl",
+    "sha256": "b541e2ba79fc6aaa3850f8a7f88af43d97c1c80649c01142ee4146eddbc599e4"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/v/virtualenv/virtualenv-21.2.0-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/virtualenv/virtualenv-21.2.0-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/virtualenv/virtualenv-21.2.0-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/virtualenv/virtualenv-21.2.0-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/virtualenv-21.2.0-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "virtualenv-21.2.0-py3-none-any.whl",
+    "sha256": "1bd755b504931164a5a496d217c014d098426cddc79363ad66ac78125f9d908f"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/source/w/wcwidth/wcwidth-0.6.0.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/wcwidth/wcwidth-0.6.0.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/wcwidth/wcwidth-0.6.0.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/wcwidth/wcwidth-0.6.0.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/wcwidth-0.6.0.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "wcwidth-0.6.0.tar.gz",
+    "sha256": "cdc4e4262d6ef9a1a57e018384cbeb1208d8abbc64176027e2c2455c81313159"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/w/webcolors/webcolors-25.10.0-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/webcolors/webcolors-25.10.0-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/webcolors/webcolors-25.10.0-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/webcolors/webcolors-25.10.0-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/webcolors-25.10.0-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "webcolors-25.10.0-py3-none-any.whl",
+    "sha256": "032c727334856fc0b968f63daa252a1ac93d33db2f5267756623c210e57a4f1d"
+  },
+  {
+    "type": "file",
+    "url": "https://mirrors.mit.edu/sage/spkg/upstream/webencodings/webencodings-0.5.1.tar.gz",
+    "mirror-urls": [
+      "https://mirror.koddos.net/sagemath/spkg/upstream/webencodings/webencodings-0.5.1.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/webencodings/webencodings-0.5.1.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/webencodings-0.5.1.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "webencodings-0.5.1.tar.gz",
+    "sha256": "b36a1c245f2d304965eb4e0a82848379241dc04b865afcc4aab16748587e1923"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/w/websocket_client/websocket_client-1.9.0-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/websocket_client/websocket_client-1.9.0-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/websocket_client/websocket_client-1.9.0-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/websocket_client/websocket_client-1.9.0-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/websocket_client-1.9.0-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "websocket_client-1.9.0-py3-none-any.whl",
+    "sha256": "af248a825037ef591efbf6ed20cc5faa03d3b47b9e5a2230a529eeee1c1fc3ef"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/w/wheel/wheel-0.46.3-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/wheel/wheel-0.46.3-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/wheel/wheel-0.46.3-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/wheel/wheel-0.46.3-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/wheel-0.46.3-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "wheel-0.46.3-py3-none-any.whl",
+    "sha256": "4b399d56c9d9338230118d705d9737a2a468ccca63d5e813e2a4fc7815d8bc4d"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/w/widgetsnbextension/widgetsnbextension-4.0.15-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/widgetsnbextension/widgetsnbextension-4.0.15-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/widgetsnbextension/widgetsnbextension-4.0.15-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/widgetsnbextension/widgetsnbextension-4.0.15-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/widgetsnbextension-4.0.15-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "widgetsnbextension-4.0.15-py3-none-any.whl",
+    "sha256": "8156704e4346a571d9ce73b84bee86a29906c9abfd7223b7228a28899ccf3366"
+  },
+  {
+    "type": "file",
+    "url": "https://github.com/zeromq/libzmq/releases/download/v4.3.5/zeromq-4.3.5.tar.gz",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/zeromq/zeromq-4.3.5.tar.gz",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/zeromq/zeromq-4.3.5.tar.gz",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/zeromq/zeromq-4.3.5.tar.gz",
+      "https://github.com/sagemath/sage/releases/download/10.9/zeromq-4.3.5.tar.gz"
+    ],
+    "dest": "upstream",
+    "dest-filename": "zeromq-4.3.5.tar.gz",
+    "sha256": "6653ef5910f17954861fe72332e68b03ca6e4d9c7160eb3a8de5a5a913bfab43"
+  },
+  {
+    "type": "file",
+    "url": "https://files.pythonhosted.org/packages/py3/z/zipp/zipp-3.23.0-py3-none-any.whl",
+    "mirror-urls": [
+      "https://mirrors.mit.edu/sage/spkg/upstream/zipp/zipp-3.23.0-py3-none-any.whl",
+      "https://mirror.koddos.net/sagemath/spkg/upstream/zipp/zipp-3.23.0-py3-none-any.whl",
+      "https://www-ftp.lip6.fr/pub/math/sagemath/spkg/upstream/zipp/zipp-3.23.0-py3-none-any.whl",
+      "https://github.com/sagemath/sage/releases/download/10.9/zipp-3.23.0-py3-none-any.whl"
+    ],
+    "dest": "upstream",
+    "dest-filename": "zipp-3.23.0-py3-none-any.whl",
+    "sha256": "071652d6115ed432f5ce1d34c336c0adfd6a884660d1e9712a256d3d3bd4b14e"
+  }
+]
